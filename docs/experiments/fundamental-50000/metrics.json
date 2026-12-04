@@ -1,0 +1,532 @@
+{
+  "sample": {
+    "rows": 50000,
+    "seed": 42,
+    "prior_sample_overlap": 5000,
+    "labelled_questions": 48,
+    "id_selector_spark_version": "3.5.8",
+    "source_sha256": "33fd454e9b1aa98d32b09dde683ef28273aee559f6549b3fc042072e60a38738",
+    "manifest_sha256": "544071e96b2b27b3aed189573f6aefdf686f6bb3e783cc825be3b25373fcfab9",
+    "parquet_files": 16,
+    "parquet_bytes": 39815859,
+    "staging_seconds": 22.581
+  },
+  "minhash": {
+    "candidate_recall": 0.5111111111111111,
+    "recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.29841269841269835
+    },
+    "community_retrieval": {
+      "positives": 27,
+      "candidates_found": 7,
+      "candidate_recall": 0.25925925925925924,
+      "recall_at_10": {
+        "queries": 50,
+        "mean_recall": 0.14
+      }
+    },
+    "original_clusters": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 45,
+      "tn": 55,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "supported_merge_clusters": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 35,
+      "tn": 55,
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "f1": 0.36363636363636365
+    }
+  },
+  "retrieval": {
+    "question_count": 50000,
+    "candidates_per_question": 100,
+    "minhash_old_misses": 22,
+    "dense_exact_search_seconds": 27.333261249994393,
+    "dense_and_fusion_seconds": 33.97885241598124,
+    "methods": {
+      "bm25": {
+        "positives": 45,
+        "candidates_found": 41,
+        "candidate_recall": 0.9111111111111111,
+        "recall_at_10": {
+          "queries": 21,
+          "mean_recall": 0.30158730158730157
+        },
+        "recovered_min_hash_misses": [
+          [
+            4281066,
+            44619484
+          ],
+          [
+            4281066,
+            47522896
+          ],
+          [
+            16113570,
+            26417461
+          ],
+          [
+            16113570,
+            30139813
+          ],
+          [
+            16113570,
+            34760806
+          ],
+          [
+            17915562,
+            32413966
+          ],
+          [
+            17915562,
+            36631014
+          ],
+          [
+            17915562,
+            48935467
+          ],
+          [
+            17915562,
+            56518944
+          ],
+          [
+            26417461,
+            34760806
+          ],
+          [
+            26544695,
+            44619484
+          ],
+          [
+            26544695,
+            47522896
+          ],
+          [
+            30139813,
+            34760806
+          ],
+          [
+            30139813,
+            41969377
+          ],
+          [
+            32413966,
+            36631014
+          ],
+          [
+            32413966,
+            56518944
+          ],
+          [
+            36631014,
+            48935467
+          ],
+          [
+            36631014,
+            56518944
+          ]
+        ],
+        "directed_candidate_count": 4999598
+      },
+      "vector": {
+        "positives": 45,
+        "candidates_found": 28,
+        "candidate_recall": 0.6222222222222222,
+        "recall_at_10": {
+          "queries": 21,
+          "mean_recall": 0.21428571428571427
+        },
+        "recovered_min_hash_misses": [
+          [
+            4281066,
+            44619484
+          ],
+          [
+            16113570,
+            26417461
+          ],
+          [
+            16113570,
+            30139813
+          ],
+          [
+            17915562,
+            36631014
+          ],
+          [
+            26544695,
+            44619484
+          ],
+          [
+            32413966,
+            36631014
+          ],
+          [
+            36631014,
+            48935467
+          ]
+        ],
+        "directed_candidate_count": 5000000
+      },
+      "hybrid": {
+        "positives": 45,
+        "candidates_found": 37,
+        "candidate_recall": 0.8222222222222222,
+        "recall_at_10": {
+          "queries": 21,
+          "mean_recall": 0.326984126984127
+        },
+        "recovered_min_hash_misses": [
+          [
+            4281066,
+            44619484
+          ],
+          [
+            4281066,
+            47522896
+          ],
+          [
+            16113570,
+            26417461
+          ],
+          [
+            16113570,
+            30139813
+          ],
+          [
+            16113570,
+            34760806
+          ],
+          [
+            17915562,
+            32413966
+          ],
+          [
+            17915562,
+            36631014
+          ],
+          [
+            17915562,
+            48935467
+          ],
+          [
+            17915562,
+            56518944
+          ],
+          [
+            26417461,
+            34760806
+          ],
+          [
+            26544695,
+            44619484
+          ],
+          [
+            30139813,
+            41969377
+          ],
+          [
+            32413966,
+            36631014
+          ],
+          [
+            36631014,
+            48935467
+          ],
+          [
+            36631014,
+            56518944
+          ]
+        ],
+        "directed_candidate_count": 5000000
+      }
+    }
+  },
+  "dedup": {
+    "bm25": {
+      "training": {
+        "available_positive_pairs": 2291,
+        "available_ordinary_links": 17360,
+        "n_train_positive": 2291,
+        "n_train_weak_negative": 2291,
+        "external_test_positive_pairs": 27
+      },
+      "candidate_method": "bm25",
+      "candidate_pairs": 4381640,
+      "pair_scoring": {
+        "supervised": {
+          "dev": {
+            "threshold": 0.4678417444229126,
+            "tp": 20,
+            "fp": 1,
+            "fn": 25,
+            "tn": 54,
+            "precision": 0.9523809523809523,
+            "recall": 0.4444444444444444,
+            "f1": 0.6060606060606061
+          },
+          "dev_precision_target_met": true,
+          "test": {
+            "tp": 31,
+            "fp": 6,
+            "fn": 14,
+            "tn": 49,
+            "precision": 0.8378378378378378,
+            "recall": 0.6888888888888889,
+            "f1": 0.7560975609756098
+          }
+        },
+        "lexical": {
+          "dev": {
+            "threshold": 0.20975258946418762,
+            "tp": 20,
+            "fp": 1,
+            "fn": 25,
+            "tn": 54,
+            "precision": 0.9523809523809523,
+            "recall": 0.4444444444444444,
+            "f1": 0.6060606060606061
+          },
+          "dev_precision_target_met": true,
+          "test": {
+            "tp": 40,
+            "fp": 10,
+            "fn": 5,
+            "tn": 45,
+            "precision": 0.8,
+            "recall": 0.8888888888888888,
+            "f1": 0.8421052631578947
+          }
+        }
+      },
+      "positive_edges": 905657,
+      "signed_edges_within_positive_components": 4256773,
+      "signed_contractions": 45535,
+      "connected_components": {
+        "clusters": 846,
+        "largest": 49140,
+        "multi_member": 15,
+        "test": {
+          "tp": 45,
+          "fp": 55,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.45,
+          "recall": 1.0,
+          "f1": 0.6206896551724138
+        }
+      },
+      "signed": {
+        "clusters": 4465,
+        "largest": 10805,
+        "multi_member": 1121,
+        "test": {
+          "tp": 23,
+          "fp": 1,
+          "fn": 22,
+          "tn": 54,
+          "precision": 0.9583333333333334,
+          "recall": 0.5111111111111111,
+          "f1": 0.6666666666666666
+        }
+      },
+      "seconds": 28.769746000005398,
+      "extra_community_positive_retrieval": {
+        "bm25": {
+          "positives": 27,
+          "candidates_found": 14,
+          "candidate_recall": 0.5185185185185185,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.16399999999999998
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 4999598
+        },
+        "vector": {
+          "positives": 27,
+          "candidates_found": 14,
+          "candidate_recall": 0.5185185185185185,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.16
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 5000000
+        },
+        "hybrid": {
+          "positives": 27,
+          "candidates_found": 16,
+          "candidate_recall": 0.5925925925925926,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.204
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 5000000
+        }
+      },
+      "extra_community_positive_clustering": {
+        "connected_components": 1.0,
+        "signed": 0.4074074074074074
+      }
+    },
+    "hybrid": {
+      "training": {
+        "available_positive_pairs": 2291,
+        "available_ordinary_links": 17360,
+        "n_train_positive": 2291,
+        "n_train_weak_negative": 2291,
+        "external_test_positive_pairs": 27
+      },
+      "candidate_method": "hybrid",
+      "candidate_pairs": 4038087,
+      "pair_scoring": {
+        "supervised": {
+          "dev": {
+            "threshold": 0.4678417444229126,
+            "tp": 34,
+            "fp": 1,
+            "fn": 11,
+            "tn": 54,
+            "precision": 0.9714285714285714,
+            "recall": 0.7555555555555555,
+            "f1": 0.85
+          },
+          "dev_precision_target_met": true,
+          "test": {
+            "tp": 28,
+            "fp": 6,
+            "fn": 17,
+            "tn": 49,
+            "precision": 0.8235294117647058,
+            "recall": 0.6222222222222222,
+            "f1": 0.7088607594936709
+          }
+        },
+        "lexical": {
+          "dev": {
+            "threshold": 0.009772533550858498,
+            "tp": 34,
+            "fp": 1,
+            "fn": 11,
+            "tn": 54,
+            "precision": 0.9714285714285714,
+            "recall": 0.7555555555555555,
+            "f1": 0.85
+          },
+          "dev_precision_target_met": true,
+          "test": {
+            "tp": 37,
+            "fp": 8,
+            "fn": 8,
+            "tn": 47,
+            "precision": 0.8222222222222222,
+            "recall": 0.8222222222222222,
+            "f1": 0.8222222222222222
+          }
+        }
+      },
+      "positive_edges": 1867864,
+      "signed_edges_within_positive_components": 4001312,
+      "signed_contractions": 47634,
+      "connected_components": {
+        "clusters": 296,
+        "largest": 49700,
+        "multi_member": 6,
+        "test": {
+          "tp": 45,
+          "fp": 55,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.45,
+          "recall": 1.0,
+          "f1": 0.6206896551724138
+        }
+      },
+      "signed": {
+        "clusters": 2366,
+        "largest": 23909,
+        "multi_member": 627,
+        "test": {
+          "tp": 19,
+          "fp": 26,
+          "fn": 26,
+          "tn": 29,
+          "precision": 0.4222222222222222,
+          "recall": 0.4222222222222222,
+          "f1": 0.4222222222222222
+        }
+      },
+      "seconds": 30.780044791987166,
+      "extra_community_positive_retrieval": {
+        "bm25": {
+          "positives": 27,
+          "candidates_found": 14,
+          "candidate_recall": 0.5185185185185185,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.16399999999999998
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 4999598
+        },
+        "vector": {
+          "positives": 27,
+          "candidates_found": 14,
+          "candidate_recall": 0.5185185185185185,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.16
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 5000000
+        },
+        "hybrid": {
+          "positives": 27,
+          "candidates_found": 16,
+          "candidate_recall": 0.5925925925925926,
+          "recall_at_10": {
+            "queries": 50,
+            "mean_recall": 0.204
+          },
+          "recovered_min_hash_misses": [],
+          "directed_candidate_count": 5000000
+        }
+      },
+      "extra_community_positive_clustering": {
+        "connected_components": 1.0,
+        "signed": 0.5925925925925926
+      }
+    }
+  },
+  "local_timing": {
+    "bm25": {
+      "seconds": 41.590781083970796
+    },
+    "embedding": {
+      "seconds": 155.24392883304972,
+      "shape": [
+        50000,
+        384
+      ]
+    }
+  },
+  "postlinks": {
+    "source": "https://datasets-documentation.s3.eu-west-3.amazonaws.com/stackoverflow/parquet/postlinks.parquet",
+    "row_groups": [
+      0,
+      3,
+      6
+    ],
+    "selected_rows": 2423822
+  }
+}
