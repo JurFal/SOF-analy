@@ -1,4 +1,4 @@
-"""Compare lexical, semantic, and hybrid retrieval on the fixed 50,000 questions."""
+"""Compare BM25, semantic, and hybrid retrieval on a fixed sample."""
 
 import argparse
 import json
@@ -154,13 +154,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("encode", "bm25", "compare"))
     parser.add_argument("--output", type=Path, default=Path("outputs/fundamental-50000"))
+    parser.add_argument("--manifest", type=Path, default=Path("outputs/cluster-scale-50000/sample-ids.txt"))
+    parser.add_argument("--baseline", type=Path, default=Path("outputs/cluster-scale-50000"))
     args = parser.parse_args()
     output = args.output
     questions = sample(output / "sample.parquet")
     ids = np.asarray([row["question_id"] for row in questions], dtype=np.int64)
-    baseline = Path("outputs/cluster-scale-50000")
-    expected = np.loadtxt(baseline / "sample-ids.txt", dtype=np.int64)
-    assert (ids == expected).all() and len(ids) == 50000
+    expected = np.loadtxt(args.manifest, dtype=np.int64)
+    assert np.array_equal(ids, expected) and len(ids) > LIMIT
     start = time.monotonic()
     if args.stage == "encode":
         embeddings = encode(questions, Path("models/all-MiniLM-L6-v2"))
@@ -183,7 +184,7 @@ def main():
     np.save(output / "dense.npy", dense)
     np.save(output / "hybrid.npy", hybrid)
     labels = [label for label in load_labels("evaluation/pilot_labels.csv") if label.split == "test"]
-    old = json.loads((baseline / "evaluation.json").read_text())
+    old = json.loads((args.baseline / "evaluation.json").read_text())
     missing = {tuple(item["pair"]) for item in old["missed_duplicates"] if item["stage"] == "candidate generation"}
     results = {name: recall_report(ids, ranking, labels, missing)
                for name, ranking in (("bm25", bm25), ("vector", dense), ("hybrid", hybrid))}

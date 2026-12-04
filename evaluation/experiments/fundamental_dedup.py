@@ -188,19 +188,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--postlinks", required=True, type=Path)
     parser.add_argument("--output", type=Path, default=Path("outputs/fundamental-50000"))
-    parser.add_argument("--ranking", choices=("bm25", "hybrid"), default="bm25")
+    parser.add_argument("--ranking", choices=("bm25", "vector", "hybrid"), default="bm25")
+    parser.add_argument("--training-exclusion-ids", type=Path, help="Exclude the groups of every ID in this manifest")
     args = parser.parse_args()
     output = args.output
     start = time.monotonic()
     fixed = sample(output / "sample.parquet")
     ids = np.asarray([row["question_id"] for row in fixed])
-    assert len(ids) == 50000
     labels = load_labels("evaluation/pilot_labels.csv")
     dev = [label for label in labels if label.split == "dev"]
     test = [label for label in labels if label.split == "test"]
     source = Path("so_questions_mysql.parquet")
     links = pq.read_table(args.postlinks, columns=["PostId", "RelatedPostId", "LinkTypeId"])
-    train, external, provenance = community_pairs(links, source, ids.tolist(), labels)
+    exclusion_ids = (np.loadtxt(args.training_exclusion_ids, dtype=np.int64) if args.training_exclusion_ids else ids)
+    assert np.isin(ids, exclusion_ids).all()
+    train, external, provenance = community_pairs(links, source, exclusion_ids.tolist(), labels)
+    current_ids = set(ids.tolist())
+    external = [label for label in external if label.left in current_ids and label.right in current_ids]
+    provenance["external_test_positive_pairs"] = len(external)
     print(f"Prepared training groups: {provenance}", flush=True)
     train_ids = {q for pairs in train.values() for pair in pairs for q in pair}
     training_posts = load_training_posts(source, train_ids)
@@ -224,7 +229,7 @@ def main():
     train_y = np.repeat([0, 1], len(train[0]))
     learner = make_pipeline(StandardScaler(), LogisticRegression(max_iter=500, random_state=42))
     learner.fit(train_x, train_y)
-    ranking = np.load(output / f"{args.ranking}.npy")
+    ranking = np.load(output / ("dense.npy" if args.ranking == "vector" else f"{args.ranking}.npy"))
     candidates, left, right = unique_edges(ranking)
     all_label_left, all_label_right = pair_indices([label.pair for label in labels])
     label_in_candidates = np.isin(all_label_left * len(ids) + all_label_right, candidates, assume_unique=True)
@@ -239,24 +244,31 @@ def main():
                               "test": classification(test, lambda pair: bool(decisions[pair]))}
 
     print(f"Scoring {len(candidates):,} undirected {args.ranking} candidates", flush=True)
-    supervised, _ = predict_scores(features, learner, left, right)
+    supervised, lexical = predict_scores(features, learner, left, right)
     print("Scoring finished. Comparing the two clustering objectives.", flush=True)
-    tau = pair_results["supervised"]["dev"]["threshold"]
-    positive = supervised >= tau
-    components = threshold_components(len(ids), left, right, positive)
-
     def log_odds(values):
         clipped = np.clip(values, 1e-5, 1 - 1e-5)
         return np.log(clipped / (1 - clipped))
 
-    margins = log_odds(supervised.astype(np.float64)) - log_odds(tau)
-    margins[positive & (margins <= 0)] = 1e-10
-    signed, merges, usable_edges = signed_clustering(len(ids), left, right, margins, components)
+    assignments = {}
+    cluster_results = {}
+    for scorer, values in (("supervised", supervised), ("lexical", lexical)):
+        tau = pair_results[scorer]["dev"]["threshold"]
+        positive = values >= tau
+        components = threshold_components(len(ids), left, right, positive)
+        margins = log_odds(values.astype(np.float64)) - log_odds(tau)
+        margins[positive & (margins <= 0)] = 1e-10
+        signed, merges, usable_edges = signed_clustering(len(ids), left, right, margins, components)
+        cluster_results[scorer] = {
+            "positive_edges": int(positive.sum()), "signed_edges_within_positive_components": usable_edges,
+            "signed_contractions": merges,
+            "connected_components": cluster_report(test, ids, components), "signed": cluster_report(test, ids, signed),
+        }
+        assignments[scorer] = (components, signed)
+    components, signed = assignments["supervised"]
     report = {
         "training": provenance, "candidate_method": args.ranking, "candidate_pairs": len(candidates), "pair_scoring": pair_results,
-        "positive_edges": int(positive.sum()), "signed_edges_within_positive_components": usable_edges,
-        "signed_contractions": merges,
-        "connected_components": cluster_report(test, ids, components), "signed": cluster_report(test, ids, signed),
+        **cluster_results["supervised"], "cluster_by_scorer": cluster_results,
         "seconds": time.monotonic() - start,
     }
     if external:
@@ -270,7 +282,8 @@ def main():
         }
     write_json(output / f"dedup-{args.ranking}.json", report)
     np.savez_compressed(output / f"memberships-{args.ranking}.npz", question_ids=ids,
-                        connected_components=components, signed=signed)
+                        connected_components=components, signed=signed,
+                        lexical_connected_components=assignments["lexical"][0], lexical_signed=assignments["lexical"][1])
     print(json.dumps(report, ensure_ascii=False), flush=True)
 
 
