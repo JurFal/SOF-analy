@@ -1,0 +1,76 @@
+{
+  "questions": {
+    "rows": 5000,
+    "identical_keys": true,
+    "exact_table_match": true,
+    "differences": {
+      "question_id": 0,
+      "title": 0,
+      "body": 0,
+      "tags": 0,
+      "link": 0
+    }
+  },
+  "candidates": {
+    "rows": 347272,
+    "identical_keys": true,
+    "exact_table_match": false,
+    "differences": {
+      "left_id": 0,
+      "right_id": 0,
+      "title_score": {
+        "max_absolute_delta": 0.0,
+        "null_mismatches": 0
+      },
+      "body_score": {
+        "max_absolute_delta": 1.0000021644085422e-12,
+        "null_mismatches": 0
+      },
+      "tags_score": {
+        "max_absolute_delta": 0.0,
+        "null_mismatches": 0
+      },
+      "score": {
+        "max_absolute_delta": 1.0000333894311098e-12,
+        "null_mismatches": 0
+      }
+    }
+  },
+  "retrieval": {
+    "rows": 50000,
+    "identical_keys": true,
+    "exact_table_match": false,
+    "differences": {
+      "question_id": 0,
+      "neighbor_id": 0,
+      "title_score": {
+        "max_absolute_delta": 0.0,
+        "null_mismatches": 0
+      },
+      "body_score": {
+        "max_absolute_delta": 0.0,
+        "null_mismatches": 0
+      },
+      "tags_score": {
+        "max_absolute_delta": 0.0,
+        "null_mismatches": 0
+      },
+      "score": {
+        "max_absolute_delta": 1.0000333894311098e-12,
+        "null_mismatches": 0
+      },
+      "rank": 0
+    }
+  },
+  "clusters": {
+    "rows": 5000,
+    "identical_keys": true,
+    "exact_table_match": true,
+    "differences": {
+      "question_id": 0,
+      "representative_id": 0,
+      "cluster_id": 0,
+      "cluster_size": 0
+    }
+  }
+}

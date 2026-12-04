@@ -1,0 +1,280 @@
+{
+  "status": "complete",
+  "questions": 5000,
+  "candidate_pairs": 347272,
+  "band_lower": 0.3,
+  "band_upper_exclusive": 0.39,
+  "model_gate": {
+    "threshold": 0.02,
+    "tp": 18,
+    "fp": 0,
+    "fn": 27,
+    "tn": 55,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.5714285714285714
+  },
+  "promoted_candidate_edges": 324,
+  "evaluated_model_pairs": 5418,
+  "singleton_membership_changes": 145,
+  "cluster_results": {
+    "dev": {
+      "baseline": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 30,
+        "tn": 54,
+        "precision": 0.9375,
+        "recall": 0.3333333333333333,
+        "f1": 0.4918032786885246
+      },
+      "rescue": {
+        "tp": 14,
+        "fp": 1,
+        "fn": 31,
+        "tn": 54,
+        "precision": 0.9333333333333333,
+        "recall": 0.3111111111111111,
+        "f1": 0.4666666666666667
+      },
+      "singleton_rescue": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 30,
+        "tn": 54,
+        "precision": 0.9375,
+        "recall": 0.3333333333333333,
+        "f1": 0.4918032786885246
+      },
+      "pair_differences": [
+        {
+          "pair": [
+            11235173,
+            30444031
+          ],
+          "duplicate": true,
+          "note": "插入时避免重复"
+        }
+      ],
+      "singleton_pair_differences": []
+    },
+    "test": {
+      "baseline": {
+        "tp": 24,
+        "fp": 2,
+        "fn": 21,
+        "tn": 53,
+        "precision": 0.9230769230769231,
+        "recall": 0.5333333333333333,
+        "f1": 0.676056338028169
+      },
+      "rescue": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 42,
+        "tn": 53,
+        "precision": 0.6,
+        "recall": 0.06666666666666667,
+        "f1": 0.12
+      },
+      "singleton_rescue": {
+        "tp": 26,
+        "fp": 2,
+        "fn": 19,
+        "tn": 53,
+        "precision": 0.9285714285714286,
+        "recall": 0.5777777777777777,
+        "f1": 0.7123287671232876
+      },
+      "pair_differences": [
+        {
+          "pair": [
+            1655599,
+            9526550
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            1655599,
+            22288776
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            1655599,
+            27073117
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            1655599,
+            30290880
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            1655599,
+            39999128
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            1655599,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            9526550,
+            22288776
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            9526550,
+            27073117
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            9526550,
+            39999128
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            9526550,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            16113570,
+            34760806
+          ],
+          "duplicate": true,
+          "note": "给表新增字段"
+        },
+        {
+          "pair": [
+            22288776,
+            27073117
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            22288776,
+            30290880
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            22288776,
+            39999128
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            22288776,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            27073117,
+            30290880
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            27073117,
+            39999128
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            27073117,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            30290880,
+            39999128
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            30290880,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        },
+        {
+          "pair": [
+            39999128,
+            47189123
+          ],
+          "duplicate": true,
+          "note": "修改表字段名"
+        }
+      ],
+      "singleton_pair_differences": [
+        {
+          "pair": [
+            16113570,
+            26417461
+          ],
+          "duplicate": true,
+          "note": "给表新增字段"
+        },
+        {
+          "pair": [
+            26417461,
+            34760806
+          ],
+          "duplicate": true,
+          "note": "给表新增字段"
+        }
+      ]
+    }
+  },
+  "seconds": 60.88
+}

@@ -1,0 +1,5 @@
+pyspark==3.5.7
+graphframes-py==0.12.3
+numpy==1.26.4
+pyarrow>=18,<25
+setuptools>=69,<81

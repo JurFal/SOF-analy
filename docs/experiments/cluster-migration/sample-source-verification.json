@@ -1,0 +1,13 @@
+{
+  "rows": 5000,
+  "matching_fields": [
+    "question_id",
+    "title",
+    "body_html",
+    "tags",
+    "score",
+    "accepted_answer_id",
+    "link"
+  ],
+  "hdfs_sample_sha256": "30faeaac4d75e8eaca805291ddedda353fe155384a6d162d4ac3f2e303ba0b73"
+}

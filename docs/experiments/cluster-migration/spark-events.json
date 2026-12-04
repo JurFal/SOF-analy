@@ -1,0 +1,19 @@
+{
+  "spark_version": "3.5.8",
+  "application_id": "app-20261203234150-0015",
+  "start_ms": 1796359306448,
+  "end_ms": 1796359916962,
+  "executors": {
+    "0": "model-worker.example",
+    "1": "hdfs-worker.example",
+    "2": "spark-driver.example"
+  },
+  "successful_tasks_per_host": {
+    "model-worker.example": 120,
+    "hdfs-worker.example": 2249,
+    "spark-driver.example": 65
+  },
+  "successful_stages": 174,
+  "failures": {},
+  "application_seconds": 610.514
+}

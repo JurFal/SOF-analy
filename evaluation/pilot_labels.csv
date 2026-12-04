@@ -1,0 +1,201 @@
+left_id,right_id,duplicate,split,kind,note
+854128,7462938,1,dev,same_intent,查询重复行
+854128,8220476,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+854128,12077443,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+854128,22062265,1,dev,same_intent,查询重复行
+854128,47614575,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+854128,66788219,1,dev,same_intent,查询重复行
+4712809,29830881,0,dev,different_intent,删除重复行并留一条 / PDO 获取刚插入的自增 ID
+4712809,30444031,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+4712809,37933505,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+4712809,46235411,1,dev,same_intent,删除重复行并留一条
+4712809,49532076,1,dev,same_intent,删除重复行并留一条
+4712809,55703588,1,dev,same_intent,删除重复行并留一条
+4712809,59611546,1,dev,same_intent,删除重复行并留一条
+5049010,7462938,1,dev,same_intent,查询重复行
+5049010,11235173,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+5049010,22062265,1,dev,same_intent,查询重复行
+5049010,23547812,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+5049010,24491011,1,dev,same_intent,查询重复行
+5049010,29456570,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+5049010,30513604,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+5049010,44511926,1,dev,same_intent,查询重复行
+7462938,11235173,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+7462938,23547812,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+7462938,30444031,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+7462938,36167389,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+7462938,46235411,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+7462938,49532076,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+8220476,11235173,1,dev,same_intent,插入时避免重复
+8220476,24303309,1,dev,same_intent,插入时避免重复
+8220476,29456570,1,dev,same_intent,插入时避免重复
+8220476,30444031,1,dev,same_intent,插入时避免重复
+8220476,30513604,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+8220476,44511926,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+8220476,47614575,1,dev,same_intent,插入时避免重复
+8220476,55703588,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+8220476,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+10753066,16849898,1,dev,same_intent,PDO 获取刚插入的自增 ID
+10753066,22062265,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+10753066,23547812,1,dev,same_intent,PDO 获取刚插入的自增 ID
+10753066,36167389,1,dev,same_intent,PDO 获取刚插入的自增 ID
+10753066,59611546,0,dev,different_intent,删除重复行并留一条 / PDO 获取刚插入的自增 ID
+11235173,12077443,1,dev,same_intent,插入时避免重复
+11235173,23547812,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+11235173,30444031,1,dev,same_intent,插入时避免重复
+11235173,37933505,1,dev,same_intent,插入时避免重复
+12077443,24303309,1,dev,same_intent,插入时避免重复
+12077443,29456570,1,dev,same_intent,插入时避免重复
+12077443,37933505,1,dev,same_intent,插入时避免重复
+12077443,46235411,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+12077443,47614575,1,dev,same_intent,插入时避免重复
+12077443,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+16849898,29830881,1,dev,same_intent,PDO 获取刚插入的自增 ID
+16849898,30444031,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+16849898,36167389,1,dev,same_intent,PDO 获取刚插入的自增 ID
+16849898,47614575,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+22062265,24491011,1,dev,same_intent,查询重复行
+22062265,29456570,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+22062265,36167389,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+22062265,44511926,1,dev,same_intent,查询重复行
+22062265,55703588,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+22985574,24303309,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+22985574,30444031,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+22985574,36167389,1,dev,same_intent,PDO 获取刚插入的自增 ID
+23547812,24491011,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+23547812,37933505,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+23547812,47614575,0,dev,different_intent,插入时避免重复 / PDO 获取刚插入的自增 ID
+23547812,59611546,0,dev,different_intent,删除重复行并留一条 / PDO 获取刚插入的自增 ID
+24303309,30444031,1,dev,same_intent,插入时避免重复
+24303309,37933505,1,dev,same_intent,插入时避免重复
+24303309,47614575,1,dev,same_intent,插入时避免重复
+24303309,55703588,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+24303309,59611546,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+24303309,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+24491011,44511926,1,dev,same_intent,查询重复行
+24491011,46235411,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+24491011,47614575,0,dev,same_topic_distinct_intent,查询重复行 / 插入时避免重复
+24491011,66788219,1,dev,same_intent,查询重复行
+29456570,37933505,1,dev,same_intent,插入时避免重复
+29456570,46235411,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+29456570,47614575,1,dev,same_intent,插入时避免重复
+29456570,49532076,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+29456570,55703588,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+29830881,55703588,0,dev,different_intent,删除重复行并留一条 / PDO 获取刚插入的自增 ID
+30444031,37933505,1,dev,same_intent,插入时避免重复
+30444031,47614575,1,dev,same_intent,插入时避免重复
+30444031,55703588,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+30513604,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+36167389,44511926,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+36167389,59611546,0,dev,different_intent,删除重复行并留一条 / PDO 获取刚插入的自增 ID
+36167389,66788219,0,dev,different_intent,查询重复行 / PDO 获取刚插入的自增 ID
+37933505,47614575,1,dev,same_intent,插入时避免重复
+44511926,46235411,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+44511926,66788219,1,dev,same_intent,查询重复行
+46235411,49532076,1,dev,same_intent,删除重复行并留一条
+46235411,59611546,1,dev,same_intent,删除重复行并留一条
+47614575,55703588,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+47614575,59611546,0,dev,same_topic_distinct_intent,删除重复行并留一条 / 插入时避免重复
+49532076,55703588,1,dev,same_intent,删除重复行并留一条
+55703588,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+59611546,66788219,0,dev,same_topic_distinct_intent,查询重复行 / 删除重复行并留一条
+1655599,9526550,1,test,same_intent,修改表字段名
+1655599,16113570,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+1655599,22288776,1,test,same_intent,修改表字段名
+1655599,27073117,1,test,same_intent,修改表字段名
+1655599,30139813,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+1655599,30290880,1,test,same_intent,修改表字段名
+1655599,32413966,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+1655599,34760806,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+1655599,39999128,1,test,same_intent,修改表字段名
+1655599,47189123,1,test,same_intent,修改表字段名
+1655599,47522896,0,test,different_intent,修改表字段名 / 从 DATETIME 提取日期
+4281066,26544695,1,test,same_intent,从 DATETIME 提取日期
+4281066,27073117,0,test,different_intent,修改表字段名 / 从 DATETIME 提取日期
+4281066,32413966,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+4281066,36631014,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+4281066,44619484,1,test,same_intent,从 DATETIME 提取日期
+4281066,47522896,1,test,same_intent,从 DATETIME 提取日期
+4281066,48935467,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+4281066,56518944,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+9526550,16113570,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+9526550,17915562,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+9526550,22288776,1,test,same_intent,修改表字段名
+9526550,27073117,1,test,same_intent,修改表字段名
+9526550,32413966,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+9526550,34760806,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+9526550,36631014,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+9526550,39999128,1,test,same_intent,修改表字段名
+9526550,41969377,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+9526550,47189123,1,test,same_intent,修改表字段名
+16113570,26417461,1,test,same_intent,给表新增字段
+16113570,27073117,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+16113570,30139813,1,test,same_intent,给表新增字段
+16113570,34760806,1,test,same_intent,给表新增字段
+16113570,39999128,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+16113570,41969377,1,test,same_intent,给表新增字段
+17915562,30139813,0,test,different_intent,给表新增字段 / 按自然日筛选 DATETIME
+17915562,32413966,1,test,same_intent,按自然日筛选 DATETIME
+17915562,36631014,1,test,same_intent,按自然日筛选 DATETIME
+17915562,44619484,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+17915562,48935467,1,test,same_intent,按自然日筛选 DATETIME
+17915562,56518944,1,test,same_intent,按自然日筛选 DATETIME
+22288776,26417461,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+22288776,27073117,1,test,same_intent,修改表字段名
+22288776,30290880,1,test,same_intent,修改表字段名
+22288776,32413966,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+22288776,34760806,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+22288776,36631014,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+22288776,39999128,1,test,same_intent,修改表字段名
+22288776,41969377,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+22288776,47189123,1,test,same_intent,修改表字段名
+26417461,26544695,0,test,different_intent,给表新增字段 / 从 DATETIME 提取日期
+26417461,30139813,1,test,same_intent,给表新增字段
+26417461,30290880,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+26417461,34760806,1,test,same_intent,给表新增字段
+26417461,39999128,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+26417461,41969377,1,test,same_intent,给表新增字段
+26417461,44619484,0,test,different_intent,给表新增字段 / 从 DATETIME 提取日期
+26417461,47189123,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+26544695,30139813,0,test,different_intent,给表新增字段 / 从 DATETIME 提取日期
+26544695,36631014,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+26544695,41969377,0,test,different_intent,给表新增字段 / 从 DATETIME 提取日期
+26544695,44619484,1,test,same_intent,从 DATETIME 提取日期
+26544695,47522896,1,test,same_intent,从 DATETIME 提取日期
+26544695,48935467,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+26544695,56518944,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+27073117,30290880,1,test,same_intent,修改表字段名
+27073117,32413966,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+27073117,34760806,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+27073117,39999128,1,test,same_intent,修改表字段名
+27073117,47189123,1,test,same_intent,修改表字段名
+30139813,30290880,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+30139813,34760806,1,test,same_intent,给表新增字段
+30139813,39999128,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+30139813,41969377,1,test,same_intent,给表新增字段
+30290880,34760806,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+30290880,39999128,1,test,same_intent,修改表字段名
+30290880,41969377,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+30290880,47189123,1,test,same_intent,修改表字段名
+32413966,36631014,1,test,same_intent,按自然日筛选 DATETIME
+32413966,39999128,0,test,different_intent,修改表字段名 / 按自然日筛选 DATETIME
+32413966,44619484,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+32413966,56518944,1,test,same_intent,按自然日筛选 DATETIME
+34760806,39999128,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+34760806,41969377,1,test,same_intent,给表新增字段
+34760806,47189123,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+36631014,44619484,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+36631014,48935467,1,test,same_intent,按自然日筛选 DATETIME
+36631014,56518944,1,test,same_intent,按自然日筛选 DATETIME
+39999128,44619484,0,test,different_intent,修改表字段名 / 从 DATETIME 提取日期
+39999128,47189123,1,test,same_intent,修改表字段名
+39999128,47522896,0,test,different_intent,修改表字段名 / 从 DATETIME 提取日期
+41969377,44619484,0,test,different_intent,给表新增字段 / 从 DATETIME 提取日期
+41969377,47189123,0,test,same_topic_distinct_intent,修改表字段名 / 给表新增字段
+41969377,48935467,0,test,different_intent,给表新增字段 / 按自然日筛选 DATETIME
+44619484,47189123,0,test,different_intent,修改表字段名 / 从 DATETIME 提取日期
+44619484,47522896,1,test,same_intent,从 DATETIME 提取日期
+44619484,56518944,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+47522896,48935467,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+47522896,56518944,0,test,same_topic_distinct_intent,从 DATETIME 提取日期 / 按自然日筛选 DATETIME
+48935467,56518944,1,test,same_intent,按自然日筛选 DATETIME

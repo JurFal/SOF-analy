@@ -1,0 +1,341 @@
+{
+  "evaluation_sample": {
+    "test_pairs": 100,
+    "test_positives": 45,
+    "sample_ids_sha256": "6b27d7c80304a2fc7962424a0c44df167cda81b1da90d853a333ccbafa18b3ff",
+    "labels_sha256": "488de9b8cc1ba0fb58c36dcb2fe3ad0197df2ffb7848571616a7031b362cacfc"
+  },
+  "migration": {
+    "question_ids": {
+      "local_rows": 5000,
+      "cluster_rows": 5000,
+      "missing_from_cluster": 0,
+      "new_on_cluster": 0,
+      "changed_common": 0
+    },
+    "candidate_pairs": {
+      "same_keys": true,
+      "equal_scores_including_null": false,
+      "max_score_delta": 1.0000333894311098e-12
+    },
+    "top10_rank": {
+      "local_rows": 50000,
+      "cluster_rows": 50000,
+      "missing_from_cluster": 0,
+      "new_on_cluster": 0,
+      "changed_common": 0
+    },
+    "cluster_assignments": {
+      "local_rows": 5000,
+      "cluster_rows": 5000,
+      "missing_from_cluster": 0,
+      "new_on_cluster": 0,
+      "changed_common": 0
+    },
+    "model_cluster_validation": {
+      "questions": 5000,
+      "protected_existing_multi_member_assignments": 694,
+      "clusters_total": 4442,
+      "largest_cluster": 12,
+      "multi_member_clusters": 409
+    }
+  },
+  "local_reference": {
+    "candidate_recall": 0.9333333333333333,
+    "title_baseline_recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8492063492063492
+    },
+    "recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8650793650793651
+    },
+    "pair_classifier": {
+      "tp": 27,
+      "fp": 4,
+      "fn": 18,
+      "tn": 51,
+      "precision": 0.8709677419354839,
+      "recall": 0.6,
+      "f1": 0.7105263157894737
+    },
+    "clusters": {
+      "tp": 24,
+      "fp": 2,
+      "fn": 21,
+      "tn": 53,
+      "precision": 0.9230769230769231,
+      "recall": 0.5333333333333333,
+      "f1": 0.676056338028169
+    }
+  },
+  "local_reference_with_guarded_model": {
+    "tp": 26,
+    "fp": 2,
+    "fn": 19,
+    "tn": 53,
+    "precision": 0.9285714285714286,
+    "recall": 0.5777777777777777,
+    "f1": 0.7123287671232876
+  },
+  "cluster_lexical": {
+    "candidate_recall": 0.9333333333333333,
+    "title_baseline_recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8492063492063492
+    },
+    "recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8650793650793651
+    },
+    "pair_classifier": {
+      "tp": 27,
+      "fp": 4,
+      "fn": 18,
+      "tn": 51,
+      "precision": 0.8709677419354839,
+      "recall": 0.6,
+      "f1": 0.7105263157894737
+    },
+    "clusters": {
+      "tp": 24,
+      "fp": 2,
+      "fn": 21,
+      "tn": 53,
+      "precision": 0.9230769230769231,
+      "recall": 0.5333333333333333,
+      "f1": 0.676056338028169
+    }
+  },
+  "cluster_with_model": {
+    "candidate_recall": 0.9333333333333333,
+    "title_baseline_recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8492063492063492
+    },
+    "recall_at_10": {
+      "queries": 21,
+      "mean_recall": 0.8650793650793651
+    },
+    "pair_classifier": {
+      "tp": 28,
+      "fp": 4,
+      "fn": 17,
+      "tn": 51,
+      "precision": 0.875,
+      "recall": 0.6222222222222222,
+      "f1": 0.7272727272727273
+    },
+    "clusters": {
+      "tp": 26,
+      "fp": 2,
+      "fn": 19,
+      "tn": 53,
+      "precision": 0.9285714285714286,
+      "recall": 0.5777777777777777,
+      "f1": 0.7123287671232876
+    }
+  },
+  "execution": {
+    "local_reference": {
+      "status": "trial",
+      "questions": 5000,
+      "seed": 42,
+      "master": "local[4]",
+      "candidate_pairs": 347272,
+      "directed_candidates": 495956,
+      "buckets": {
+        "title": {
+          "buckets": 8496,
+          "skipped": 15,
+          "largest": 1616
+        },
+        "body": {
+          "buckets": 7682,
+          "skipped": 22,
+          "largest": 1546
+        }
+      },
+      "clusters": {
+        "total": 4593,
+        "multi_member": 287,
+        "largest": 11
+      },
+      "threshold": 0.39,
+      "calibration": [],
+      "scorer": "title-heavy",
+      "weights": [
+        0.7,
+        0.25,
+        0.05
+      ],
+      "seconds": 68.91
+    },
+    "cluster": {
+      "status": "trial",
+      "questions": 5000,
+      "seed": 42,
+      "master": "spark://spark-driver.example:17077",
+      "application_id": "app-20261203234150-0015",
+      "table_root": "hdfs://hdfs-worker.example:19100/so-dedup/runs/pilot-5000/lexical",
+      "candidate_pairs": 347272,
+      "directed_candidates": 495956,
+      "buckets": {
+        "title": {
+          "buckets": 8496,
+          "skipped": 15,
+          "largest": 1616
+        },
+        "body": {
+          "buckets": 7682,
+          "skipped": 22,
+          "largest": 1546
+        }
+      },
+      "clusters": {
+        "total": 4593,
+        "multi_member": 287,
+        "largest": 11
+      },
+      "threshold": 0.39,
+      "calibration": [],
+      "scorer": "title-heavy",
+      "weights": [
+        0.7,
+        0.25,
+        0.05
+      ],
+      "seconds": 605.03
+    },
+    "spark_events": {
+      "spark_version": "3.5.8",
+      "application_id": "app-20261203234150-0015",
+      "start_ms": 1796359306448,
+      "end_ms": 1796359916962,
+      "executors": {
+        "0": "model-worker.example",
+        "1": "hdfs-worker.example",
+        "2": "spark-driver.example"
+      },
+      "successful_tasks_per_host": {
+        "model-worker.example": 120,
+        "hdfs-worker.example": 2249,
+        "spark-driver.example": 65
+      },
+      "successful_stages": 174,
+      "failures": {},
+      "application_seconds": 610.514
+    },
+    "model": {
+      "status": "complete",
+      "mode": "guarded-only",
+      "hostname": "worker2",
+      "questions": 5000,
+      "band": [
+        0.3,
+        0.39
+      ],
+      "model_threshold": 0.02,
+      "band_pairs": 5321,
+      "evaluated_model_pairs": 4326,
+      "promoted_candidate_edges": 275,
+      "singleton_membership_changes": 151,
+      "preserves_existing_multi_member_clusters": true,
+      "model_seconds": 457.591,
+      "seconds": 457.803,
+      "cluster_results": {
+        "dev": {
+          "baseline": {
+            "tp": 15,
+            "fp": 1,
+            "fn": 30,
+            "tn": 54,
+            "precision": 0.9375,
+            "recall": 0.3333333333333333,
+            "f1": 0.4918032786885246
+          },
+          "guarded": {
+            "tp": 16,
+            "fp": 1,
+            "fn": 29,
+            "tn": 54,
+            "precision": 0.9411764705882353,
+            "recall": 0.35555555555555557,
+            "f1": 0.5161290322580645
+          },
+          "reviewed_pair_decisions": {
+            "tp": 17,
+            "fp": 0,
+            "fn": 28,
+            "tn": 55,
+            "precision": 1.0,
+            "recall": 0.37777777777777777,
+            "f1": 0.5483870967741935
+          },
+          "changed_pairs": [
+            {
+              "pair": [
+                46235411,
+                59611546
+              ],
+              "duplicate": true,
+              "note": "删除重复行并留一条"
+            }
+          ]
+        },
+        "test": {
+          "baseline": {
+            "tp": 24,
+            "fp": 2,
+            "fn": 21,
+            "tn": 53,
+            "precision": 0.9230769230769231,
+            "recall": 0.5333333333333333,
+            "f1": 0.676056338028169
+          },
+          "guarded": {
+            "tp": 26,
+            "fp": 2,
+            "fn": 19,
+            "tn": 53,
+            "precision": 0.9285714285714286,
+            "recall": 0.5777777777777777,
+            "f1": 0.7123287671232876
+          },
+          "reviewed_pair_decisions": {
+            "tp": 28,
+            "fp": 4,
+            "fn": 17,
+            "tn": 51,
+            "precision": 0.875,
+            "recall": 0.6222222222222222,
+            "f1": 0.7272727272727273
+          },
+          "changed_pairs": [
+            {
+              "pair": [
+                16113570,
+                26417461
+              ],
+              "duplicate": true,
+              "note": "给表新增字段"
+            },
+            {
+              "pair": [
+                26417461,
+                34760806
+              ],
+              "duplicate": true,
+              "note": "给表新增字段"
+            }
+          ]
+        }
+      }
+    },
+    "model_location": "model-worker.example",
+    "model_input_export_seconds": 8.62,
+    "measured_pipeline_stage_seconds": 1071.45,
+    "guarded_hdfs_path": "hdfs://hdfs-worker.example:19100/so-dedup/runs/pilot-5000/guarded-clusters",
+    "guarded_hdfs_sha256": "f75dd59e01997dd4253d0dc6fab22cc8d1106714d84663d1f450571561bb0b34"
+  }
+}

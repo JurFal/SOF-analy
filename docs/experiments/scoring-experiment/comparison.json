@@ -1,0 +1,5924 @@
+{
+  "questions": 5000,
+  "candidate_pairs": 347272,
+  "extra_representative_pairs": 8035,
+  "profile_options": {
+    "baseline": {
+      "weights": [
+        0.55,
+        0.35,
+        0.1
+      ],
+      "tag_feature": "raw_tags_score"
+    },
+    "title-heavy": {
+      "weights": [
+        0.7,
+        0.25,
+        0.05
+      ],
+      "tag_feature": "raw_tags_score"
+    },
+    "specific-tags": {
+      "weights": [
+        0.55,
+        0.35,
+        0.1
+      ],
+      "tag_feature": "specific_tags_score"
+    },
+    "cross-field": {
+      "weights": [
+        0.45,
+        0.25,
+        0.05,
+        0.25
+      ],
+      "tag_feature": "specific_tags_score"
+    }
+  },
+  "thresholds": [
+    0.7,
+    0.69,
+    0.68,
+    0.67,
+    0.66,
+    0.65,
+    0.64,
+    0.63,
+    0.62,
+    0.61,
+    0.6,
+    0.59,
+    0.58,
+    0.57,
+    0.56,
+    0.55,
+    0.54,
+    0.53,
+    0.52,
+    0.51,
+    0.5,
+    0.49,
+    0.48,
+    0.47,
+    0.46,
+    0.45,
+    0.44,
+    0.43,
+    0.42,
+    0.41,
+    0.4,
+    0.39,
+    0.38,
+    0.37,
+    0.36,
+    0.35,
+    0.34,
+    0.33,
+    0.32,
+    0.31,
+    0.3,
+    0.29,
+    0.28,
+    0.27,
+    0.26,
+    0.25,
+    0.24,
+    0.23,
+    0.22,
+    0.21,
+    0.2,
+    0.19,
+    0.18,
+    0.17,
+    0.16,
+    0.15
+  ],
+  "baseline": {
+    "scorer": "baseline",
+    "threshold": 0.35,
+    "dev_clusters": {
+      "tp": 14,
+      "fp": 1,
+      "fn": 31,
+      "tn": 54,
+      "precision": 0.9333333333333333,
+      "recall": 0.3111111111111111,
+      "f1": 0.4666666666666667
+    },
+    "holdout_clusters": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 24,
+      "tn": 55,
+      "precision": 1.0,
+      "recall": 0.4666666666666667,
+      "f1": 0.6363636363636364
+    },
+    "multi_member_clusters": 273,
+    "known_false_merge": false,
+    "known_true_merge": true
+  },
+  "dev_winner": {
+    "scorer": "title-heavy",
+    "threshold": 0.39,
+    "dev_clusters": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 30,
+      "tn": 54,
+      "precision": 0.9375,
+      "recall": 0.3333333333333333,
+      "f1": 0.4918032786885246
+    },
+    "holdout_clusters": {
+      "tp": 24,
+      "fp": 2,
+      "fn": 21,
+      "tn": 53,
+      "precision": 0.9230769230769231,
+      "recall": 0.5333333333333333,
+      "f1": 0.676056338028169
+    },
+    "multi_member_clusters": 287,
+    "known_false_merge": false,
+    "known_true_merge": true
+  },
+  "recommended": {
+    "scorer": "title-heavy",
+    "threshold": 0.39,
+    "dev_clusters": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 30,
+      "tn": 54,
+      "precision": 0.9375,
+      "recall": 0.3333333333333333,
+      "f1": 0.4918032786885246
+    },
+    "holdout_clusters": {
+      "tp": 24,
+      "fp": 2,
+      "fn": 21,
+      "tn": 53,
+      "precision": 0.9230769230769231,
+      "recall": 0.5333333333333333,
+      "f1": 0.676056338028169
+    },
+    "multi_member_clusters": 287,
+    "known_false_merge": false,
+    "known_true_merge": true
+  },
+  "promotion_rule": "Held-out recall and F1 must improve versus baseline, precision >= 0.85, audited false merge absent.",
+  "profile_dev_optima": {
+    "baseline": {
+      "scorer": "baseline",
+      "threshold": 0.35,
+      "dev_clusters": {
+        "tp": 14,
+        "fp": 1,
+        "fn": 31,
+        "tn": 54,
+        "precision": 0.9333333333333333,
+        "recall": 0.3111111111111111,
+        "f1": 0.4666666666666667
+      },
+      "holdout_clusters": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 24,
+        "tn": 55,
+        "precision": 1.0,
+        "recall": 0.4666666666666667,
+        "f1": 0.6363636363636364
+      },
+      "multi_member_clusters": 273,
+      "known_false_merge": false,
+      "known_true_merge": true
+    },
+    "title-heavy": {
+      "scorer": "title-heavy",
+      "threshold": 0.39,
+      "dev_clusters": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 30,
+        "tn": 54,
+        "precision": 0.9375,
+        "recall": 0.3333333333333333,
+        "f1": 0.4918032786885246
+      },
+      "holdout_clusters": {
+        "tp": 24,
+        "fp": 2,
+        "fn": 21,
+        "tn": 53,
+        "precision": 0.9230769230769231,
+        "recall": 0.5333333333333333,
+        "f1": 0.676056338028169
+      },
+      "multi_member_clusters": 287,
+      "known_false_merge": false,
+      "known_true_merge": true
+    },
+    "specific-tags": {
+      "scorer": "specific-tags",
+      "threshold": 0.36,
+      "dev_clusters": {
+        "tp": 12,
+        "fp": 1,
+        "fn": 33,
+        "tn": 54,
+        "precision": 0.9230769230769231,
+        "recall": 0.26666666666666666,
+        "f1": 0.41379310344827586
+      },
+      "holdout_clusters": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 23,
+        "tn": 55,
+        "precision": 1.0,
+        "recall": 0.4888888888888889,
+        "f1": 0.6567164179104478
+      },
+      "multi_member_clusters": 288,
+      "known_false_merge": false,
+      "known_true_merge": true
+    },
+    "cross-field": {
+      "scorer": "cross-field",
+      "threshold": 0.3,
+      "dev_clusters": {
+        "tp": 13,
+        "fp": 1,
+        "fn": 32,
+        "tn": 54,
+        "precision": 0.9285714285714286,
+        "recall": 0.28888888888888886,
+        "f1": 0.4406779661016949
+      },
+      "holdout_clusters": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 25,
+        "tn": 55,
+        "precision": 1.0,
+        "recall": 0.4444444444444444,
+        "f1": 0.6153846153846154
+      },
+      "multi_member_clusters": 328,
+      "known_false_merge": false,
+      "known_true_merge": true
+    }
+  },
+  "all_comparisons": {
+    "baseline": [
+      {
+        "scorer": "baseline",
+        "threshold": 0.7,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.69,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.68,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.67,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.66,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.65,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 5,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.64,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 6,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.63,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 6,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.62,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 12,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.61,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 13,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.6,
+        "dev_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 15,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.59,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 16,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.58,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 20,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.57,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 27,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.56,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 31,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.55,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 36,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.54,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 36,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.53,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 42,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.52,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 47,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.51,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 55,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.5,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 66,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.49,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 80,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.48,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 29,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.35555555555555557,
+          "f1": 0.5245901639344263
+        },
+        "multi_member_clusters": 96,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.47,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 30,
+          "tn": 54,
+          "precision": 0.9375,
+          "recall": 0.3333333333333333,
+          "f1": 0.4918032786885246
+        },
+        "multi_member_clusters": 107,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.46,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 25,
+          "tn": 54,
+          "precision": 0.9523809523809523,
+          "recall": 0.4444444444444444,
+          "f1": 0.6060606060606061
+        },
+        "multi_member_clusters": 128,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.45,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 25,
+          "tn": 54,
+          "precision": 0.9523809523809523,
+          "recall": 0.4444444444444444,
+          "f1": 0.6060606060606061
+        },
+        "multi_member_clusters": 141,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.44,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 165,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.43,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 38,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.15555555555555556,
+          "f1": 0.2692307692307692
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 186,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.42,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 36,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 205,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.41,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 36,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 228,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.4,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 255,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.39,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 22,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5111111111111111,
+          "f1": 0.6764705882352942
+        },
+        "multi_member_clusters": 283,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.38,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 292,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.37,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 277,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.36,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 272,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.35,
+        "dev_clusters": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 31,
+          "tn": 54,
+          "precision": 0.9333333333333333,
+          "recall": 0.3111111111111111,
+          "f1": 0.4666666666666667
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 273,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.34,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 38,
+          "tn": 54,
+          "precision": 0.875,
+          "recall": 0.15555555555555556,
+          "f1": 0.2641509433962264
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 269,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.33,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 38,
+          "tn": 54,
+          "precision": 0.875,
+          "recall": 0.15555555555555556,
+          "f1": 0.2641509433962264
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 243,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.32,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 233,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.31,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 220,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.3,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 204,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.29,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 170,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.28,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 143,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.27,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 125,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.26,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 107,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.25,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 72,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.24,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 11,
+          "fn": 36,
+          "tn": 44,
+          "precision": 0.45,
+          "recall": 0.2,
+          "f1": 0.27692307692307694
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 59,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.23,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 49,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.22,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 36,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.21,
+        "dev_clusters": {
+          "tp": 13,
+          "fp": 12,
+          "fn": 32,
+          "tn": 43,
+          "precision": 0.52,
+          "recall": 0.28888888888888886,
+          "f1": 0.37142857142857144
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 29,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.2,
+        "dev_clusters": {
+          "tp": 16,
+          "fp": 14,
+          "fn": 29,
+          "tn": 41,
+          "precision": 0.5333333333333333,
+          "recall": 0.35555555555555557,
+          "f1": 0.4266666666666667
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 15,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.19,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 7,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.18,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.17,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.16,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "baseline",
+        "threshold": 0.15,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      }
+    ],
+    "title-heavy": [
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.7,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 16,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.69,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "multi_member_clusters": 19,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.68,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "multi_member_clusters": 22,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.67,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 24,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.66,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 27,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.65,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 29,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.64,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 31,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.63,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 36,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.62,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 38,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.61,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 41,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.6,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 46,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.59,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 55,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.58,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 39,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.13333333333333333,
+          "f1": 0.23529411764705882
+        },
+        "multi_member_clusters": 65,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.57,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 34,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.24444444444444444,
+          "f1": 0.39285714285714285
+        },
+        "multi_member_clusters": 77,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.56,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "multi_member_clusters": 82,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.55,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 30,
+          "tn": 54,
+          "precision": 0.9375,
+          "recall": 0.3333333333333333,
+          "f1": 0.4918032786885246
+        },
+        "multi_member_clusters": 95,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.54,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 30,
+          "tn": 54,
+          "precision": 0.9375,
+          "recall": 0.3333333333333333,
+          "f1": 0.4918032786885246
+        },
+        "multi_member_clusters": 112,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.53,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 30,
+          "tn": 54,
+          "precision": 0.9375,
+          "recall": 0.3333333333333333,
+          "f1": 0.4918032786885246
+        },
+        "multi_member_clusters": 120,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.52,
+        "dev_clusters": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 39,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.13333333333333333,
+          "f1": 0.23529411764705882
+        },
+        "holdout_clusters": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 28,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.37777777777777777,
+          "f1": 0.5483870967741935
+        },
+        "multi_member_clusters": 124,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.51,
+        "dev_clusters": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 37,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.17777777777777778,
+          "f1": 0.3018867924528302
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 143,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.5,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 36,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 158,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.49,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 36,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 180,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.48,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 36,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 190,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.47,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 215,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.46,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 22,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5111111111111111,
+          "f1": 0.6764705882352942
+        },
+        "multi_member_clusters": 249,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.45,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 22,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5111111111111111,
+          "f1": 0.6764705882352942
+        },
+        "multi_member_clusters": 260,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.44,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 279,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.43,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 34,
+          "tn": 54,
+          "precision": 0.9166666666666666,
+          "recall": 0.24444444444444444,
+          "f1": 0.38596491228070173
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 288,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.42,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 21,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5333333333333333,
+          "f1": 0.6956521739130435
+        },
+        "multi_member_clusters": 297,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.41,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 21,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5333333333333333,
+          "f1": 0.6956521739130435
+        },
+        "multi_member_clusters": 297,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.4,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 21,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5333333333333333,
+          "f1": 0.6956521739130435
+        },
+        "multi_member_clusters": 295,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.39,
+        "dev_clusters": {
+          "tp": 15,
+          "fp": 1,
+          "fn": 30,
+          "tn": 54,
+          "precision": 0.9375,
+          "recall": 0.3333333333333333,
+          "f1": 0.4918032786885246
+        },
+        "holdout_clusters": {
+          "tp": 24,
+          "fp": 2,
+          "fn": 21,
+          "tn": 53,
+          "precision": 0.9230769230769231,
+          "recall": 0.5333333333333333,
+          "f1": 0.676056338028169
+        },
+        "multi_member_clusters": 287,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.38,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 23,
+          "fp": 4,
+          "fn": 22,
+          "tn": 51,
+          "precision": 0.8518518518518519,
+          "recall": 0.5111111111111111,
+          "f1": 0.6388888888888888
+        },
+        "multi_member_clusters": 286,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.37,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 284,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.36,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 270,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.35,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 273,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.34,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 250,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.33,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 237,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.32,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 200,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.31,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 178,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.3,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 141,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.29,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 111,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.28,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 36,
+          "tn": 51,
+          "precision": 0.6923076923076923,
+          "recall": 0.2,
+          "f1": 0.3103448275862069
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 76,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.27,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 36,
+          "tn": 51,
+          "precision": 0.6923076923076923,
+          "recall": 0.2,
+          "f1": 0.3103448275862069
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 66,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.26,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 58,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.25,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 49,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.24,
+        "dev_clusters": {
+          "tp": 14,
+          "fp": 13,
+          "fn": 31,
+          "tn": 42,
+          "precision": 0.5185185185185185,
+          "recall": 0.3111111111111111,
+          "f1": 0.3888888888888889
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 32,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.23,
+        "dev_clusters": {
+          "tp": 16,
+          "fp": 14,
+          "fn": 29,
+          "tn": 41,
+          "precision": 0.5333333333333333,
+          "recall": 0.35555555555555557,
+          "f1": 0.4266666666666667
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 26,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.22,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 19,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.21,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 14,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.2,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 7,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.19,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 5,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.18,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.17,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.16,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "title-heavy",
+        "threshold": 0.15,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      }
+    ],
+    "specific-tags": [
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.7,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.69,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.68,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.67,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.66,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.65,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.64,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.63,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 6,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.62,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 9,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.61,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 11,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.6,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 12,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.59,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 17,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.58,
+        "dev_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 19,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.57,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 21,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.56,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 26,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.55,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "multi_member_clusters": 33,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.54,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 33,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.53,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 38,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.52,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 43,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.51,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 48,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.5,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 53,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.49,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 64,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.48,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 39,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.13333333333333333,
+          "f1": 0.23529411764705882
+        },
+        "multi_member_clusters": 74,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.47,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 87,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.46,
+        "dev_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 107,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.45,
+        "dev_clusters": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 43,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.044444444444444446,
+          "f1": 0.0851063829787234
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 124,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.44,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 25,
+          "tn": 54,
+          "precision": 0.9523809523809523,
+          "recall": 0.4444444444444444,
+          "f1": 0.6060606060606061
+        },
+        "multi_member_clusters": 144,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.43,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 25,
+          "tn": 54,
+          "precision": 0.9523809523809523,
+          "recall": 0.4444444444444444,
+          "f1": 0.6060606060606061
+        },
+        "multi_member_clusters": 164,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.42,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 25,
+          "tn": 54,
+          "precision": 0.9523809523809523,
+          "recall": 0.4444444444444444,
+          "f1": 0.6060606060606061
+        },
+        "multi_member_clusters": 182,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.41,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 38,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.15555555555555556,
+          "f1": 0.2692307692307692
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 1,
+          "fn": 24,
+          "tn": 54,
+          "precision": 0.9545454545454546,
+          "recall": 0.4666666666666667,
+          "f1": 0.6268656716417911
+        },
+        "multi_member_clusters": 208,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.4,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 38,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.15555555555555556,
+          "f1": 0.2692307692307692
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 223,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.39,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 250,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.38,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 279,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.37,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 22,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.5111111111111111,
+          "f1": 0.6764705882352942
+        },
+        "multi_member_clusters": 286,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.36,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 288,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.35,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 283,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.34,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 272,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.33,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 38,
+          "tn": 54,
+          "precision": 0.875,
+          "recall": 0.15555555555555556,
+          "f1": 0.2641509433962264
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 272,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.32,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 38,
+          "tn": 54,
+          "precision": 0.875,
+          "recall": 0.15555555555555556,
+          "f1": 0.2641509433962264
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 252,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.31,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 38,
+          "tn": 54,
+          "precision": 0.875,
+          "recall": 0.15555555555555556,
+          "f1": 0.2641509433962264
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 229,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.3,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 223,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.29,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 219,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.28,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 187,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.27,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 163,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.26,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 137,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.25,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 123,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.24,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 95,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.23,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 76,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.22,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 36,
+          "tn": 51,
+          "precision": 0.6923076923076923,
+          "recall": 0.2,
+          "f1": 0.3103448275862069
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 54,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.21,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 11,
+          "fn": 36,
+          "tn": 44,
+          "precision": 0.45,
+          "recall": 0.2,
+          "f1": 0.27692307692307694
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 42,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.2,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 34,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.19,
+        "dev_clusters": {
+          "tp": 13,
+          "fp": 12,
+          "fn": 32,
+          "tn": 43,
+          "precision": 0.52,
+          "recall": 0.28888888888888886,
+          "f1": 0.37142857142857144
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 19,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.18,
+        "dev_clusters": {
+          "tp": 16,
+          "fp": 14,
+          "fn": 29,
+          "tn": 41,
+          "precision": 0.5333333333333333,
+          "recall": 0.35555555555555557,
+          "f1": 0.4266666666666667
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 10,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.17,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 7,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.16,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "specific-tags",
+        "threshold": 0.15,
+        "dev_clusters": {
+          "tp": 20,
+          "fp": 19,
+          "fn": 25,
+          "tn": 36,
+          "precision": 0.5128205128205128,
+          "recall": 0.4444444444444444,
+          "f1": 0.47619047619047616
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 1,
+        "known_false_merge": false,
+        "known_true_merge": false
+      }
+    ],
+    "cross-field": [
+      {
+        "scorer": "cross-field",
+        "threshold": 0.7,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.69,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.68,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.67,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.66,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.65,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.64,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 0,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.63,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.62,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 2,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.61,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 3,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.6,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 3,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.59,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.58,
+        "dev_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 4,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.57,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 8,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.56,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 8,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.55,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "multi_member_clusters": 9,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.54,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "multi_member_clusters": 12,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.53,
+        "dev_clusters": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 44,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.022222222222222223,
+          "f1": 0.043478260869565216
+        },
+        "holdout_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "multi_member_clusters": 16,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.52,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 19,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.51,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 20,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.5,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "multi_member_clusters": 23,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.49,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 24,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.48,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 31,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.47,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 35,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1": 0.36363636363636365
+        },
+        "multi_member_clusters": 39,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.46,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 30,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "multi_member_clusters": 44,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.45,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 52,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.44,
+        "dev_clusters": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 41,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.08888888888888889,
+          "f1": 0.16326530612244897
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 64,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.43,
+        "dev_clusters": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 40,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1": 0.2
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 78,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.42,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 94,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.41,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 106,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.4,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 125,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.39,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 149,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.38,
+        "dev_clusters": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 42,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 174,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.37,
+        "dev_clusters": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 39,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.13333333333333333,
+          "f1": 0.23529411764705882
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 199,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.36,
+        "dev_clusters": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 38,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.15555555555555556,
+          "f1": 0.2692307692307692
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 218,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.35,
+        "dev_clusters": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 35,
+          "tn": 54,
+          "precision": 0.9090909090909091,
+          "recall": 0.2222222222222222,
+          "f1": 0.35714285714285715
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 243,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.34,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 34,
+          "tn": 54,
+          "precision": 0.9166666666666666,
+          "recall": 0.24444444444444444,
+          "f1": 0.38596491228070173
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 276,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.33,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 24,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4666666666666667,
+          "f1": 0.6363636363636364
+        },
+        "multi_member_clusters": 306,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.32,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 23,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4888888888888889,
+          "f1": 0.6567164179104478
+        },
+        "multi_member_clusters": 319,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.31,
+        "dev_clusters": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 33,
+          "tn": 54,
+          "precision": 0.9230769230769231,
+          "recall": 0.26666666666666666,
+          "f1": 0.41379310344827586
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 328,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.3,
+        "dev_clusters": {
+          "tp": 13,
+          "fp": 1,
+          "fn": 32,
+          "tn": 54,
+          "precision": 0.9285714285714286,
+          "recall": 0.28888888888888886,
+          "f1": 0.4406779661016949
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 328,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.29,
+        "dev_clusters": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 37,
+          "tn": 54,
+          "precision": 0.8888888888888888,
+          "recall": 0.17777777777777778,
+          "f1": 0.2962962962962963
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 320,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.28,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 1,
+          "fn": 34,
+          "tn": 54,
+          "precision": 0.9166666666666666,
+          "recall": 0.24444444444444444,
+          "f1": 0.38596491228070173
+        },
+        "holdout_clusters": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 25,
+          "tn": 55,
+          "precision": 1.0,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "multi_member_clusters": 292,
+        "known_false_merge": false,
+        "known_true_merge": true
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.27,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 278,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.26,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 254,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.25,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 226,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.24,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 177,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.23,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 36,
+          "tn": 54,
+          "precision": 0.9,
+          "recall": 0.2,
+          "f1": 0.32727272727272727
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 139,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.22,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 36,
+          "tn": 51,
+          "precision": 0.6923076923076923,
+          "recall": 0.2,
+          "f1": 0.3103448275862069
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 98,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.21,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 8,
+          "fn": 36,
+          "tn": 47,
+          "precision": 0.5294117647058824,
+          "recall": 0.2,
+          "f1": 0.2903225806451613
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 77,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.2,
+        "dev_clusters": {
+          "tp": 9,
+          "fp": 11,
+          "fn": 36,
+          "tn": 44,
+          "precision": 0.45,
+          "recall": 0.2,
+          "f1": 0.27692307692307694
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 61,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.19,
+        "dev_clusters": {
+          "tp": 11,
+          "fp": 11,
+          "fn": 34,
+          "tn": 44,
+          "precision": 0.5,
+          "recall": 0.24444444444444444,
+          "f1": 0.3283582089552239
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 44,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.18,
+        "dev_clusters": {
+          "tp": 16,
+          "fp": 14,
+          "fn": 29,
+          "tn": 41,
+          "precision": 0.5333333333333333,
+          "recall": 0.35555555555555557,
+          "f1": 0.4266666666666667
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 27,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.17,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 16,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.16,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 13,
+        "known_false_merge": false,
+        "known_true_merge": false
+      },
+      {
+        "scorer": "cross-field",
+        "threshold": 0.15,
+        "dev_clusters": {
+          "tp": 18,
+          "fp": 17,
+          "fn": 27,
+          "tn": 38,
+          "precision": 0.5142857142857142,
+          "recall": 0.4,
+          "f1": 0.45
+        },
+        "holdout_clusters": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "tn": 55,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "multi_member_clusters": 6,
+        "known_false_merge": false,
+        "known_true_merge": false
+      }
+    ]
+  },
+  "recall_at_10": {
+    "baseline": {
+      "queries": 21,
+      "mean_recall": 0.8650793650793651
+    },
+    "title-heavy": {
+      "queries": 21,
+      "mean_recall": 0.8650793650793651
+    },
+    "specific-tags": {
+      "queries": 21,
+      "mean_recall": 0.8134920634920635
+    },
+    "cross-field": {
+      "queries": 21,
+      "mean_recall": 0.8214285714285714
+    }
+  },
+  "audit_pair_scores": {
+    "baseline": {
+      "17870-33797608": 0.149542054916,
+      "1655599-9526550": 0.588523182807
+    },
+    "title-heavy": {
+      "17870-33797608": 0.148862244223,
+      "1655599-9526550": 0.677917981888
+    },
+    "specific-tags": {
+      "17870-33797608": 0.11060228324,
+      "1655599-9526550": 0.598359092008
+    },
+    "cross-field": {
+      "17870-33797608": 0.094780589313,
+      "1655599-9526550": 0.512331923587
+    }
+  },
+  "baseline_graph_matches_previous": true,
+  "selected_graph_verified_in_spark": true
+}
