@@ -1,0 +1,1183 @@
+{
+  "elapsed_seconds": 291.317,
+  "baseline_dev_hits": 1437,
+  "dev_total": 6058,
+  "records": [
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.8,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1135,
+      "stage2_rescued_dev_hits": 25,
+      "stage2_extra_pairs": 34747,
+      "dev_hits": 1160,
+      "dev_total": 6058,
+      "dev_recall": 0.1914823374050842,
+      "delta_vs_plan_b_hits": -277,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 13116
+      },
+      "stage1_summary": {
+        "total_clusters": 318504,
+        "multi_question_clusters": 109800,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2206,
+        "within_cluster_pairs": 1600376
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24668,
+        "accepted_merges": 2073,
+        "accepted_exact_title_merges": 367,
+        "rejected_same_cluster": 838,
+        "rejected_max_size": 7896,
+        "rejected_complete_link": 13861,
+        "extra_pairs_evaluated": 245975
+      },
+      "final_summary": {
+        "total_clusters": 316431,
+        "multi_question_clusters": 108956,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2306,
+        "within_cluster_pairs": 1635123
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.8,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1135,
+      "stage2_rescued_dev_hits": 37,
+      "stage2_extra_pairs": 66058,
+      "dev_hits": 1172,
+      "dev_total": 6058,
+      "dev_recall": 0.19346318917134367,
+      "delta_vs_plan_b_hits": -265,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 13116
+      },
+      "stage1_summary": {
+        "total_clusters": 318504,
+        "multi_question_clusters": 109800,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2206,
+        "within_cluster_pairs": 1600376
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87382,
+        "accepted_merges": 6391,
+        "accepted_exact_title_merges": 283,
+        "rejected_same_cluster": 2405,
+        "rejected_max_size": 24043,
+        "rejected_complete_link": 54543,
+        "extra_pairs_evaluated": 1069199
+      },
+      "final_summary": {
+        "total_clusters": 312113,
+        "multi_question_clusters": 108469,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2352,
+        "within_cluster_pairs": 1666434
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.8,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1135,
+      "stage2_rescued_dev_hits": 64,
+      "stage2_extra_pairs": 161386,
+      "dev_hits": 1199,
+      "dev_total": 6058,
+      "dev_recall": 0.19792010564542753,
+      "delta_vs_plan_b_hits": -238,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 13116
+      },
+      "stage1_summary": {
+        "total_clusters": 318504,
+        "multi_question_clusters": 109800,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2206,
+        "within_cluster_pairs": 1600376
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87382,
+        "accepted_merges": 11002,
+        "accepted_exact_title_merges": 196,
+        "rejected_same_cluster": 3901,
+        "rejected_max_size": 26106,
+        "rejected_complete_link": 46373,
+        "extra_pairs_evaluated": 1061872
+      },
+      "final_summary": {
+        "total_clusters": 307502,
+        "multi_question_clusters": 105473,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2601,
+        "within_cluster_pairs": 1761762
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.8,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1135,
+      "stage2_rescued_dev_hits": 62,
+      "stage2_extra_pairs": 161492,
+      "dev_hits": 1197,
+      "dev_total": 6058,
+      "dev_recall": 0.19758996368438428,
+      "delta_vs_plan_b_hits": -240,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 13116
+      },
+      "stage1_summary": {
+        "total_clusters": 318504,
+        "multi_question_clusters": 109800,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2206,
+        "within_cluster_pairs": 1600376
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 248079,
+        "accepted_merges": 22198,
+        "accepted_exact_title_merges": 126,
+        "rejected_same_cluster": 6962,
+        "rejected_max_size": 50606,
+        "rejected_complete_link": 168313,
+        "extra_pairs_evaluated": 3297084
+      },
+      "final_summary": {
+        "total_clusters": 296306,
+        "multi_question_clusters": 108327,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2481,
+        "within_cluster_pairs": 1761868
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.83,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1127,
+      "stage2_rescued_dev_hits": 26,
+      "stage2_extra_pairs": 37316,
+      "dev_hits": 1153,
+      "dev_total": 6058,
+      "dev_recall": 0.1903268405414328,
+      "delta_vs_plan_b_hits": -284,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 18273
+      },
+      "stage1_summary": {
+        "total_clusters": 323661,
+        "multi_question_clusters": 110977,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1935,
+        "within_cluster_pairs": 1504303
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24669,
+        "accepted_merges": 2180,
+        "accepted_exact_title_merges": 381,
+        "rejected_same_cluster": 897,
+        "rejected_max_size": 7597,
+        "rejected_complete_link": 13995,
+        "extra_pairs_evaluated": 257396
+      },
+      "final_summary": {
+        "total_clusters": 321481,
+        "multi_question_clusters": 110081,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2044,
+        "within_cluster_pairs": 1541619
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.83,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1127,
+      "stage2_rescued_dev_hits": 37,
+      "stage2_extra_pairs": 70751,
+      "dev_hits": 1164,
+      "dev_total": 6058,
+      "dev_recall": 0.1921426213271707,
+      "delta_vs_plan_b_hits": -273,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 18273
+      },
+      "stage1_summary": {
+        "total_clusters": 323661,
+        "multi_question_clusters": 110977,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1935,
+        "within_cluster_pairs": 1504303
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87443,
+        "accepted_merges": 6705,
+        "accepted_exact_title_merges": 293,
+        "rejected_same_cluster": 2603,
+        "rejected_max_size": 22506,
+        "rejected_complete_link": 55629,
+        "extra_pairs_evaluated": 1129128
+      },
+      "final_summary": {
+        "total_clusters": 316956,
+        "multi_question_clusters": 109555,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2101,
+        "within_cluster_pairs": 1575054
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.83,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1127,
+      "stage2_rescued_dev_hits": 69,
+      "stage2_extra_pairs": 177552,
+      "dev_hits": 1196,
+      "dev_total": 6058,
+      "dev_recall": 0.19742489270386265,
+      "delta_vs_plan_b_hits": -241,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 18273
+      },
+      "stage1_summary": {
+        "total_clusters": 323661,
+        "multi_question_clusters": 110977,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1935,
+        "within_cluster_pairs": 1504303
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87443,
+        "accepted_merges": 11681,
+        "accepted_exact_title_merges": 201,
+        "rejected_same_cluster": 4242,
+        "rejected_max_size": 24879,
+        "rejected_complete_link": 46641,
+        "extra_pairs_evaluated": 1115305
+      },
+      "final_summary": {
+        "total_clusters": 311980,
+        "multi_question_clusters": 106291,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2403,
+        "within_cluster_pairs": 1681855
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.83,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1127,
+      "stage2_rescued_dev_hits": 65,
+      "stage2_extra_pairs": 174206,
+      "dev_hits": 1192,
+      "dev_total": 6058,
+      "dev_recall": 0.19676460878177615,
+      "delta_vs_plan_b_hits": -245,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 18273
+      },
+      "stage1_summary": {
+        "total_clusters": 323661,
+        "multi_question_clusters": 110977,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1935,
+        "within_cluster_pairs": 1504303
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 248405,
+        "accepted_merges": 23219,
+        "accepted_exact_title_merges": 131,
+        "rejected_same_cluster": 7548,
+        "rejected_max_size": 46326,
+        "rejected_complete_link": 171312,
+        "extra_pairs_evaluated": 3446352
+      },
+      "final_summary": {
+        "total_clusters": 300442,
+        "multi_question_clusters": 109271,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2248,
+        "within_cluster_pairs": 1678509
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.86,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1077,
+      "stage2_rescued_dev_hits": 29,
+      "stage2_extra_pairs": 50200,
+      "dev_hits": 1106,
+      "dev_total": 6058,
+      "dev_recall": 0.18256850445691647,
+      "delta_vs_plan_b_hits": -331,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30515
+      },
+      "stage1_summary": {
+        "total_clusters": 335903,
+        "multi_question_clusters": 112803,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1517,
+        "within_cluster_pairs": 1325906
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24721,
+        "accepted_merges": 2700,
+        "accepted_exact_title_merges": 485,
+        "rejected_same_cluster": 1201,
+        "rejected_max_size": 6759,
+        "rejected_complete_link": 14061,
+        "extra_pairs_evaluated": 290518
+      },
+      "final_summary": {
+        "total_clusters": 333203,
+        "multi_question_clusters": 111611,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1665,
+        "within_cluster_pairs": 1376106
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.86,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1077,
+      "stage2_rescued_dev_hits": 46,
+      "stage2_extra_pairs": 98639,
+      "dev_hits": 1123,
+      "dev_total": 6058,
+      "dev_recall": 0.18537471112578408,
+      "delta_vs_plan_b_hits": -314,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30515
+      },
+      "stage1_summary": {
+        "total_clusters": 335903,
+        "multi_question_clusters": 112803,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1517,
+        "within_cluster_pairs": 1325906
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 88120,
+        "accepted_merges": 8391,
+        "accepted_exact_title_merges": 360,
+        "rejected_same_cluster": 3588,
+        "rejected_max_size": 18792,
+        "rejected_complete_link": 57349,
+        "extra_pairs_evaluated": 1269023
+      },
+      "final_summary": {
+        "total_clusters": 327512,
+        "multi_question_clusters": 110673,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1747,
+        "within_cluster_pairs": 1424545
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.86,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1077,
+      "stage2_rescued_dev_hits": 93,
+      "stage2_extra_pairs": 246436,
+      "dev_hits": 1170,
+      "dev_total": 6058,
+      "dev_recall": 0.19313304721030042,
+      "delta_vs_plan_b_hits": -267,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30515
+      },
+      "stage1_summary": {
+        "total_clusters": 335903,
+        "multi_question_clusters": 112803,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1517,
+        "within_cluster_pairs": 1325906
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 88120,
+        "accepted_merges": 14333,
+        "accepted_exact_title_merges": 241,
+        "rejected_same_cluster": 5606,
+        "rejected_max_size": 22469,
+        "rejected_complete_link": 45712,
+        "extra_pairs_evaluated": 1210296
+      },
+      "final_summary": {
+        "total_clusters": 321570,
+        "multi_question_clusters": 106475,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2210,
+        "within_cluster_pairs": 1572342
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 30,
+      "tau_split": 0.86,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1077,
+      "stage2_rescued_dev_hits": 85,
+      "stage2_extra_pairs": 248662,
+      "dev_hits": 1162,
+      "dev_total": 6058,
+      "dev_recall": 0.19181247936612744,
+      "delta_vs_plan_b_hits": -275,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30515
+      },
+      "stage1_summary": {
+        "total_clusters": 335903,
+        "multi_question_clusters": 112803,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1517,
+        "within_cluster_pairs": 1325906
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 250707,
+        "accepted_merges": 28081,
+        "accepted_exact_title_merges": 149,
+        "rejected_same_cluster": 9923,
+        "rejected_max_size": 39769,
+        "rejected_complete_link": 172934,
+        "extra_pairs_evaluated": 3599638
+      },
+      "final_summary": {
+        "total_clusters": 307822,
+        "multi_question_clusters": 109305,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2010,
+        "within_cluster_pairs": 1574568
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.8,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1192,
+      "stage2_rescued_dev_hits": 20,
+      "stage2_extra_pairs": 25565,
+      "dev_hits": 1212,
+      "dev_total": 6058,
+      "dev_recall": 0.20006602839220866,
+      "delta_vs_plan_b_hits": -225,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 11272
+      },
+      "stage1_summary": {
+        "total_clusters": 316660,
+        "multi_question_clusters": 108478,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2280,
+        "within_cluster_pairs": 1812284
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24311,
+        "accepted_merges": 1810,
+        "accepted_exact_title_merges": 314,
+        "rejected_same_cluster": 700,
+        "rejected_max_size": 8032,
+        "rejected_complete_link": 13769,
+        "extra_pairs_evaluated": 214139
+      },
+      "final_summary": {
+        "total_clusters": 314850,
+        "multi_question_clusters": 107797,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2346,
+        "within_cluster_pairs": 1837849
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.8,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1192,
+      "stage2_rescued_dev_hits": 33,
+      "stage2_extra_pairs": 52082,
+      "dev_hits": 1225,
+      "dev_total": 6058,
+      "dev_recall": 0.20221195113898977,
+      "delta_vs_plan_b_hits": -212,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 11272
+      },
+      "stage1_summary": {
+        "total_clusters": 316660,
+        "multi_question_clusters": 108478,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2280,
+        "within_cluster_pairs": 1812284
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 86495,
+        "accepted_merges": 5957,
+        "accepted_exact_title_merges": 257,
+        "rejected_same_cluster": 2088,
+        "rejected_max_size": 25012,
+        "rejected_complete_link": 53438,
+        "extra_pairs_evaluated": 955528
+      },
+      "final_summary": {
+        "total_clusters": 310703,
+        "multi_question_clusters": 107397,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2369,
+        "within_cluster_pairs": 1864366
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.8,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1192,
+      "stage2_rescued_dev_hits": 57,
+      "stage2_extra_pairs": 137918,
+      "dev_hits": 1249,
+      "dev_total": 6058,
+      "dev_recall": 0.20617365467150875,
+      "delta_vs_plan_b_hits": -188,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 11272
+      },
+      "stage1_summary": {
+        "total_clusters": 316660,
+        "multi_question_clusters": 108478,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2280,
+        "within_cluster_pairs": 1812284
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 86495,
+        "accepted_merges": 10357,
+        "accepted_exact_title_merges": 185,
+        "rejected_same_cluster": 3451,
+        "rejected_max_size": 26556,
+        "rejected_complete_link": 46131,
+        "extra_pairs_evaluated": 968615
+      },
+      "final_summary": {
+        "total_clusters": 306303,
+        "multi_question_clusters": 104573,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2571,
+        "within_cluster_pairs": 1950202
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.8,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1192,
+      "stage2_rescued_dev_hits": 57,
+      "stage2_extra_pairs": 140573,
+      "dev_hits": 1249,
+      "dev_total": 6058,
+      "dev_recall": 0.20617365467150875,
+      "delta_vs_plan_b_hits": -188,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 11272
+      },
+      "stage1_summary": {
+        "total_clusters": 316660,
+        "multi_question_clusters": 108478,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2280,
+        "within_cluster_pairs": 1812284
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 246753,
+        "accepted_merges": 21496,
+        "accepted_exact_title_merges": 115,
+        "rejected_same_cluster": 6432,
+        "rejected_max_size": 53688,
+        "rejected_complete_link": 165137,
+        "extra_pairs_evaluated": 3049271
+      },
+      "final_summary": {
+        "total_clusters": 295164,
+        "multi_question_clusters": 107384,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2464,
+        "within_cluster_pairs": 1952857
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.83,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1172,
+      "stage2_rescued_dev_hits": 21,
+      "stage2_extra_pairs": 28134,
+      "dev_hits": 1193,
+      "dev_total": 6058,
+      "dev_recall": 0.19692967976229778,
+      "delta_vs_plan_b_hits": -244,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 17089
+      },
+      "stage1_summary": {
+        "total_clusters": 322477,
+        "multi_question_clusters": 110132,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1990,
+        "within_cluster_pairs": 1634738
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24314,
+        "accepted_merges": 1924,
+        "accepted_exact_title_merges": 329,
+        "rejected_same_cluster": 763,
+        "rejected_max_size": 7614,
+        "rejected_complete_link": 14013,
+        "extra_pairs_evaluated": 231413
+      },
+      "final_summary": {
+        "total_clusters": 320553,
+        "multi_question_clusters": 109398,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2066,
+        "within_cluster_pairs": 1662872
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.83,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1172,
+      "stage2_rescued_dev_hits": 33,
+      "stage2_extra_pairs": 56951,
+      "dev_hits": 1205,
+      "dev_total": 6058,
+      "dev_recall": 0.19891053152855728,
+      "delta_vs_plan_b_hits": -232,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 17089
+      },
+      "stage1_summary": {
+        "total_clusters": 322477,
+        "multi_question_clusters": 110132,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1990,
+        "within_cluster_pairs": 1634738
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 86610,
+        "accepted_merges": 6296,
+        "accepted_exact_title_merges": 271,
+        "rejected_same_cluster": 2314,
+        "rejected_max_size": 22950,
+        "rejected_complete_link": 55050,
+        "extra_pairs_evaluated": 1046971
+      },
+      "final_summary": {
+        "total_clusters": 316181,
+        "multi_question_clusters": 108951,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2100,
+        "within_cluster_pairs": 1691689
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.83,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1172,
+      "stage2_rescued_dev_hits": 63,
+      "stage2_extra_pairs": 155752,
+      "dev_hits": 1235,
+      "dev_total": 6058,
+      "dev_recall": 0.20386266094420602,
+      "delta_vs_plan_b_hits": -202,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 17089
+      },
+      "stage1_summary": {
+        "total_clusters": 322477,
+        "multi_question_clusters": 110132,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1990,
+        "within_cluster_pairs": 1634738
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 86610,
+        "accepted_merges": 11120,
+        "accepted_exact_title_merges": 189,
+        "rejected_same_cluster": 3844,
+        "rejected_max_size": 24928,
+        "rejected_complete_link": 46718,
+        "extra_pairs_evaluated": 1048350
+      },
+      "final_summary": {
+        "total_clusters": 311357,
+        "multi_question_clusters": 105834,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2356,
+        "within_cluster_pairs": 1790490
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.83,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1172,
+      "stage2_rescued_dev_hits": 61,
+      "stage2_extra_pairs": 154750,
+      "dev_hits": 1233,
+      "dev_total": 6058,
+      "dev_recall": 0.20353251898316277,
+      "delta_vs_plan_b_hits": -204,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 17089
+      },
+      "stage1_summary": {
+        "total_clusters": 322477,
+        "multi_question_clusters": 110132,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1990,
+        "within_cluster_pairs": 1634738
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 247317,
+        "accepted_merges": 22609,
+        "accepted_exact_title_merges": 122,
+        "rejected_same_cluster": 7105,
+        "rejected_max_size": 47789,
+        "rejected_complete_link": 169814,
+        "extra_pairs_evaluated": 3295062
+      },
+      "final_summary": {
+        "total_clusters": 299868,
+        "multi_question_clusters": 108775,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2218,
+        "within_cluster_pairs": 1789488
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.86,
+      "tau_edge": 0.92,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1089,
+      "stage2_rescued_dev_hits": 24,
+      "stage2_extra_pairs": 41783,
+      "dev_hits": 1113,
+      "dev_total": 6058,
+      "dev_recall": 0.18372400132056785,
+      "delta_vs_plan_b_hits": -324,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30040
+      },
+      "stage1_summary": {
+        "total_clusters": 335428,
+        "multi_question_clusters": 112486,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1531,
+        "within_cluster_pairs": 1374937
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 24406,
+        "accepted_merges": 2497,
+        "accepted_exact_title_merges": 442,
+        "rejected_same_cluster": 1069,
+        "rejected_max_size": 6668,
+        "rejected_complete_link": 14172,
+        "extra_pairs_evaluated": 275019
+      },
+      "final_summary": {
+        "total_clusters": 332931,
+        "multi_question_clusters": 111438,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1648,
+        "within_cluster_pairs": 1416720
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.86,
+      "tau_edge": 0.9,
+      "tau_mean": 0.86,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1089,
+      "stage2_rescued_dev_hits": 41,
+      "stage2_extra_pairs": 87449,
+      "dev_hits": 1130,
+      "dev_total": 6058,
+      "dev_recall": 0.18653020798943545,
+      "delta_vs_plan_b_hits": -307,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30040
+      },
+      "stage1_summary": {
+        "total_clusters": 335428,
+        "multi_question_clusters": 112486,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1531,
+        "within_cluster_pairs": 1374937
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87620,
+        "accepted_merges": 8109,
+        "accepted_exact_title_merges": 342,
+        "rejected_same_cluster": 3357,
+        "rejected_max_size": 18775,
+        "rejected_complete_link": 57379,
+        "extra_pairs_evaluated": 1237778
+      },
+      "final_summary": {
+        "total_clusters": 327319,
+        "multi_question_clusters": 110547,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1712,
+        "within_cluster_pairs": 1462386
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.86,
+      "tau_edge": 0.9,
+      "tau_mean": 0.84,
+      "tau_min": 0.76,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1089,
+      "stage2_rescued_dev_hits": 86,
+      "stage2_extra_pairs": 232717,
+      "dev_hits": 1175,
+      "dev_total": 6058,
+      "dev_recall": 0.19395840211290855,
+      "delta_vs_plan_b_hits": -262,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30040
+      },
+      "stage1_summary": {
+        "total_clusters": 335428,
+        "multi_question_clusters": 112486,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1531,
+        "within_cluster_pairs": 1374937
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 87620,
+        "accepted_merges": 14008,
+        "accepted_exact_title_merges": 231,
+        "rejected_same_cluster": 5340,
+        "rejected_max_size": 22276,
+        "rejected_complete_link": 45996,
+        "extra_pairs_evaluated": 1186025
+      },
+      "final_summary": {
+        "total_clusters": 321420,
+        "multi_question_clusters": 106388,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 2169,
+        "within_cluster_pairs": 1607654
+      }
+    },
+    {
+      "linkage_method": "average",
+      "alpha_title": 0.0,
+      "split_min_size": 41,
+      "max_split_size": 40,
+      "tau_split": 0.86,
+      "tau_edge": 0.88,
+      "tau_mean": 0.85,
+      "tau_min": 0.78,
+      "max_rescue_size": 25,
+      "exact_title_joint_min": 0.84,
+      "stage1_dev_hits": 1089,
+      "stage2_rescued_dev_hits": 80,
+      "stage2_extra_pairs": 235288,
+      "dev_hits": 1169,
+      "dev_total": 6058,
+      "dev_recall": 0.1929679762297788,
+      "delta_vs_plan_b_hits": -268,
+      "stage1_stats": {
+        "split_clusters_input": 747,
+        "subclusters_created": 30040
+      },
+      "stage1_summary": {
+        "total_clusters": 335428,
+        "multi_question_clusters": 112486,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1531,
+        "within_cluster_pairs": 1374937
+      },
+      "rescue_stats": {
+        "total_edges_input": 732484,
+        "eligible_edges": 250186,
+        "accepted_merges": 27728,
+        "accepted_exact_title_merges": 139,
+        "rejected_same_cluster": 9639,
+        "rejected_max_size": 39799,
+        "rejected_complete_link": 173020,
+        "extra_pairs_evaluated": 3563583
+      },
+      "final_summary": {
+        "total_clusters": 307700,
+        "multi_question_clusters": 109215,
+        "largest_cluster": 40,
+        "clusters_ge_100": 0,
+        "clusters_21_99": 1967,
+        "within_cluster_pairs": 1610225
+      }
+    }
+  ]
+}

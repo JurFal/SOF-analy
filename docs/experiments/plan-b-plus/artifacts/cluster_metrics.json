@@ -1,0 +1,454 @@
+{
+  "application_id": "app-20261215113130-0026",
+  "seed": 20261215,
+  "elapsed_seconds": 272.712,
+  "corpus_questions": 625526,
+  "metrics_625k": {
+    "plan_b": {
+      "name": "plan_b_625k",
+      "total_questions": 625526,
+      "total_clusters": 306135,
+      "singleton_clusters": 203898,
+      "multi_question_clusters": 102237,
+      "multi_question_clustered_questions": 421628,
+      "largest_cluster": 888,
+      "within_cluster_pairs": 7651286,
+      "strata": {
+        "size_2_5": {
+          "clusters": 91322,
+          "questions": 231894,
+          "within_cluster_pairs": 205679,
+          "max_size": 5,
+          "cluster_share_of_all": 0.29830630277491954,
+          "question_share_of_all": 0.37071840339170553,
+          "pair_share": 0.02688162486672175,
+          "cluster_share_of_multi": 0.8932382601210912,
+          "question_share_of_multi": 0.5499966795374122
+        },
+        "singleton": {
+          "clusters": 203898,
+          "questions": 203898,
+          "within_cluster_pairs": 0,
+          "max_size": 1,
+          "cluster_share_of_all": 0.6660394923808124,
+          "question_share_of_all": 0.3259624699852604,
+          "pair_share": 0.0
+        },
+        "size_6_20": {
+          "clusters": 9022,
+          "questions": 86310,
+          "within_cluster_pairs": 427345,
+          "max_size": 20,
+          "cluster_share_of_all": 0.02947065836967351,
+          "question_share_of_all": 0.13797987613624374,
+          "pair_share": 0.055852702408457876,
+          "cluster_share_of_multi": 0.08824593835891116,
+          "question_share_of_multi": 0.2047065185424118
+        },
+        "size_100_plus": {
+          "clusters": 205,
+          "questions": 39350,
+          "within_cluster_pairs": 5581338,
+          "max_size": 888,
+          "cluster_share_of_all": 0.0006696392114589969,
+          "question_share_of_all": 0.06290705742047493,
+          "pair_share": 0.7294640404240542,
+          "cluster_share_of_multi": 0.002005144908399112,
+          "question_share_of_multi": 0.09332871630916353
+        },
+        "size_21_99": {
+          "clusters": 1688,
+          "questions": 64074,
+          "within_cluster_pairs": 1436924,
+          "max_size": 99,
+          "cluster_share_of_all": 0.005513907263135545,
+          "question_share_of_all": 0.10243219306631539,
+          "pair_share": 0.18780163230076616,
+          "cluster_share_of_multi": 0.01651065661159854,
+          "question_share_of_multi": 0.15196808561101255
+        }
+      },
+      "community": {
+        "development": {
+          "positive_pairs": 6058,
+          "same_cluster": 1437,
+          "recall": 0.23720699900957412
+        },
+        "seen_groups": {
+          "positive_pairs": 5947,
+          "same_cluster": 480,
+          "recall": 0.08071296451992602
+        },
+        "test": {
+          "positive_pairs": 1770,
+          "same_cluster": 404,
+          "recall": 0.22824858757062147
+        },
+        "all_community": {
+          "positive_pairs": 13775,
+          "same_cluster": 2321,
+          "recall": 0.16849364791288565
+        },
+        "in_corpus_giant_comp": {
+          "positive_pairs": 3188,
+          "same_cluster": 128,
+          "recall": 0.04015056461731493
+        }
+      },
+      "community_hits_by_stratum": {
+        "size_2_5": 447,
+        "size_6_20": 484,
+        "size_100_plus": 702,
+        "size_21_99": 688
+      }
+    },
+    "joint_v4": {
+      "name": "joint_v4_625k",
+      "total_questions": 625526,
+      "total_clusters": 282417,
+      "singleton_clusters": 168359,
+      "multi_question_clusters": 114058,
+      "multi_question_clustered_questions": 457167,
+      "largest_cluster": 50,
+      "within_cluster_pairs": 1361597,
+      "strata": {
+        "size_2_5": {
+          "clusters": 93993,
+          "questions": 267582,
+          "within_cluster_pairs": 293800,
+          "max_size": 5,
+          "cluster_share_of_all": 0.33281636728667185,
+          "question_share_of_all": 0.42777118776837414,
+          "pair_share": 0.2157760335840928,
+          "cluster_share_of_multi": 0.824080730856231,
+          "question_share_of_multi": 0.5853047135948133
+        },
+        "singleton": {
+          "clusters": 168359,
+          "questions": 168359,
+          "within_cluster_pairs": 0,
+          "max_size": 1,
+          "cluster_share_of_all": 0.5961362099307053,
+          "question_share_of_all": 0.26914788513986626,
+          "pair_share": 0.0
+        },
+        "size_6_20": {
+          "clusters": 19295,
+          "questions": 167551,
+          "within_cluster_pairs": 738080,
+          "max_size": 20,
+          "cluster_share_of_all": 0.06832095801598345,
+          "question_share_of_all": 0.26785617224543823,
+          "pair_share": 0.5420693494477441,
+          "cluster_share_of_multi": 0.16916831787336267,
+          "question_share_of_multi": 0.3664984568002502
+        },
+        "size_21_99": {
+          "clusters": 770,
+          "questions": 22034,
+          "within_cluster_pairs": 329717,
+          "max_size": 50,
+          "cluster_share_of_all": 0.002726464766639402,
+          "question_share_of_all": 0.035224754846321336,
+          "pair_share": 0.24215461696816312,
+          "cluster_share_of_multi": 0.006750951270406285,
+          "question_share_of_multi": 0.048196829604936486
+        }
+      },
+      "community": {
+        "development": {
+          "positive_pairs": 6058,
+          "same_cluster": 988,
+          "recall": 0.1630901287553648
+        },
+        "seen_groups": {
+          "positive_pairs": 5947,
+          "same_cluster": 203,
+          "recall": 0.03413485791155204
+        },
+        "test": {
+          "positive_pairs": 1770,
+          "same_cluster": 252,
+          "recall": 0.1423728813559322
+        },
+        "all_community": {
+          "positive_pairs": 13775,
+          "same_cluster": 1443,
+          "recall": 0.10475499092558983
+        },
+        "in_corpus_giant_comp": {
+          "positive_pairs": 3188,
+          "same_cluster": 63,
+          "recall": 0.019761606022584692
+        }
+      },
+      "community_hits_by_stratum": {
+        "size_2_5": 438,
+        "size_6_20": 704,
+        "size_21_99": 301
+      }
+    },
+    "baseline_v3": {
+      "name": "baseline_v3_625k",
+      "total_questions": 625526,
+      "total_clusters": 565851,
+      "singleton_clusters": 521522,
+      "multi_question_clusters": 44329,
+      "multi_question_clustered_questions": 104004,
+      "largest_cluster": 38,
+      "within_cluster_pairs": 97011,
+      "strata": {
+        "size_2_5": {
+          "clusters": 43597,
+          "questions": 97980,
+          "within_cluster_pairs": 68603,
+          "max_size": 5,
+          "cluster_share_of_all": 0.0770467844008405,
+          "question_share_of_all": 0.1566361749951241,
+          "pair_share": 0.7071672284586284,
+          "cluster_share_of_multi": 0.9834871077624129,
+          "question_share_of_multi": 0.9420791508018922
+        },
+        "singleton": {
+          "clusters": 521522,
+          "questions": 521522,
+          "within_cluster_pairs": 0,
+          "max_size": 1,
+          "cluster_share_of_all": 0.9216595888316889,
+          "question_share_of_all": 0.8337335298612688,
+          "pair_share": 0.0
+        },
+        "size_6_20": {
+          "clusters": 711,
+          "questions": 5432,
+          "within_cluster_pairs": 20071,
+          "max_size": 20,
+          "cluster_share_of_all": 0.0012565145241415143,
+          "question_share_of_all": 0.00868389163679847,
+          "pair_share": 0.2068940635598025,
+          "cluster_share_of_multi": 0.016039161722574385,
+          "question_share_of_multi": 0.05222876043229106
+        },
+        "size_21_99": {
+          "clusters": 21,
+          "questions": 592,
+          "within_cluster_pairs": 8337,
+          "max_size": 38,
+          "cluster_share_of_all": 3.711224332907426e-05,
+          "question_share_of_all": 0.0009464035068086699,
+          "pair_share": 0.0859387079815691,
+          "cluster_share_of_multi": 0.0004737305150127456,
+          "question_share_of_multi": 0.0056920887658167
+        }
+      },
+      "community": {
+        "development": {
+          "positive_pairs": 6058,
+          "same_cluster": 355,
+          "recall": 0.05860019808517663
+        },
+        "seen_groups": {
+          "positive_pairs": 5947,
+          "same_cluster": 45,
+          "recall": 0.007566840423743064
+        },
+        "test": {
+          "positive_pairs": 1770,
+          "same_cluster": 94,
+          "recall": 0.05310734463276836
+        },
+        "all_community": {
+          "positive_pairs": 13775,
+          "same_cluster": 494,
+          "recall": 0.03586206896551724
+        },
+        "in_corpus_giant_comp": {
+          "positive_pairs": 3188,
+          "same_cluster": 13,
+          "recall": 0.0040777917189460475
+        }
+      },
+      "community_hits_by_stratum": {
+        "size_2_5": 433,
+        "size_6_20": 48,
+        "size_21_99": 13
+      }
+    },
+    "plan_b_plus": {
+      "name": "plan_b_plus_625k",
+      "total_questions": 625526,
+      "total_clusters": 311357,
+      "singleton_clusters": 205523,
+      "multi_question_clusters": 105834,
+      "multi_question_clustered_questions": 420003,
+      "largest_cluster": 40,
+      "within_cluster_pairs": 1790490,
+      "strata": {
+        "size_2_5": {
+          "clusters": 91531,
+          "questions": 235543,
+          "within_cluster_pairs": 215694,
+          "max_size": 5,
+          "cluster_share_of_all": 0.29397444091509106,
+          "question_share_of_all": 0.3765518939260718,
+          "pair_share": 0.12046646448737497,
+          "cluster_share_of_multi": 0.8648543946179866,
+          "question_share_of_multi": 0.5608126608619463
+        },
+        "singleton": {
+          "clusters": 205523,
+          "questions": 205523,
+          "within_cluster_pairs": 0,
+          "max_size": 1,
+          "cluster_share_of_all": 0.6600879376407147,
+          "question_share_of_all": 0.3285602836652673,
+          "pair_share": 0.0
+        },
+        "size_6_20": {
+          "clusters": 11947,
+          "questions": 116910,
+          "within_cluster_pairs": 597519,
+          "max_size": 20,
+          "cluster_share_of_all": 0.0383707448363133,
+          "question_share_of_all": 0.18689870604898917,
+          "pair_share": 0.33371814419516443,
+          "cluster_share_of_multi": 0.11288432828769583,
+          "question_share_of_multi": 0.27835515460603855
+        },
+        "size_21_99": {
+          "clusters": 2356,
+          "questions": 67550,
+          "within_cluster_pairs": 977277,
+          "max_size": 40,
+          "cluster_share_of_all": 0.007566876607880985,
+          "question_share_of_all": 0.1079891163596717,
+          "pair_share": 0.5458153913174606,
+          "cluster_share_of_multi": 0.022261277094317515,
+          "question_share_of_multi": 0.16083218453201525
+        }
+      },
+      "community": {
+        "development": {
+          "positive_pairs": 6058,
+          "same_cluster": 1235,
+          "recall": 0.20386266094420602
+        },
+        "seen_groups": {
+          "positive_pairs": 5947,
+          "same_cluster": 239,
+          "recall": 0.040188330250546495
+        },
+        "test": {
+          "positive_pairs": 1770,
+          "same_cluster": 362,
+          "recall": 0.20451977401129945
+        },
+        "all_community": {
+          "positive_pairs": 13775,
+          "same_cluster": 1836,
+          "recall": 0.13328493647912887
+        },
+        "in_corpus_giant_comp": {
+          "positive_pairs": 3188,
+          "same_cluster": 75,
+          "recall": 0.023525721455457966
+        }
+      },
+      "community_hits_by_stratum": {
+        "size_2_5": 443,
+        "size_6_20": 600,
+        "size_21_99": 793
+      }
+    }
+  },
+  "metrics_50k": {
+    "spark_minhash_lexical_50k": {
+      "total_questions": 50000,
+      "total_clusters": 48215,
+      "multi_question_clusters": 1335,
+      "largest_cluster": 23,
+      "within_cluster_pairs": 2769,
+      "positive_pairs": 83,
+      "same_cluster": 2,
+      "recall": 0.024096385542168676
+    },
+    "spark_supported_merge_50k": {
+      "total_questions": 50000,
+      "total_clusters": 36042,
+      "multi_question_clusters": 8101,
+      "largest_cluster": 30,
+      "within_cluster_pairs": 31088,
+      "positive_pairs": 83,
+      "same_cluster": 8,
+      "recall": 0.0963855421686747
+    },
+    "plan_b_on_50k": {
+      "total_questions": 50000,
+      "total_clusters": 40126,
+      "multi_question_clusters": 4273,
+      "largest_cluster": 75,
+      "within_cluster_pairs": 45809,
+      "positive_pairs": 83,
+      "same_cluster": 13,
+      "recall": 0.1566265060240964
+    },
+    "plan_b_plus_on_50k": {
+      "total_questions": 50000,
+      "total_clusters": 42456,
+      "multi_question_clusters": 4999,
+      "largest_cluster": 10,
+      "within_cluster_pairs": 11639,
+      "positive_pairs": 83,
+      "same_cluster": 13,
+      "recall": 0.1566265060240964
+    },
+    "joint_v4_on_50k": {
+      "total_questions": 50000,
+      "total_clusters": 43413,
+      "multi_question_clusters": 5155,
+      "largest_cluster": 10,
+      "within_cluster_pairs": 8684,
+      "positive_pairs": 83,
+      "same_cluster": 10,
+      "recall": 0.12048192771084337
+    },
+    "yh_relabel_original_50k": {
+      "total_questions": 50000,
+      "total_clusters": 22740,
+      "multi_question_clusters": 8508,
+      "largest_cluster": 50,
+      "within_cluster_pairs": 118796,
+      "positive_pairs": 83,
+      "same_cluster": 12,
+      "recall": 0.14457831325301204
+    },
+    "yh_relabel_retuned_50k": {
+      "total_questions": 50000,
+      "total_clusters": 48715,
+      "multi_question_clusters": 1024,
+      "largest_cluster": 9,
+      "within_cluster_pairs": 1719,
+      "positive_pairs": 83,
+      "same_cluster": 3,
+      "recall": 0.03614457831325301
+    },
+    "yh_relabel_content_50k": {
+      "total_questions": 50000,
+      "total_clusters": 49910,
+      "multi_question_clusters": 82,
+      "largest_cluster": 4,
+      "within_cluster_pairs": 99,
+      "positive_pairs": 83,
+      "same_cluster": 0,
+      "recall": 0.0
+    }
+  },
+  "sample_counts": {
+    "within_cluster:size_2_5": 67,
+    "within_cluster:size_6_20": 67,
+    "within_cluster:size_21_99": 66,
+    "cross_cluster_near_miss:joint_v4_agreed": 25,
+    "cross_cluster_near_miss:lexical_near_miss": 25,
+    "community_calibration:community_test_duplicate": 20
+  }
+}

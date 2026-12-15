@@ -1,0 +1,10 @@
+{
+  "application_id": "app-20261215042752-0025",
+  "elapsed_seconds": 72.602,
+  "questions": 625526,
+  "total_rescue_candidates": 26709,
+  "exact_title_candidates": 8240,
+  "shared_error_code_candidates": 3925,
+  "probe_36864206_39675013_captured": true,
+  "output_hdfs": "hdfs://10.176.62.215:19100/so-dedup/runs/plan-b-plus-20261215/spark_rescue_candidates"
+}

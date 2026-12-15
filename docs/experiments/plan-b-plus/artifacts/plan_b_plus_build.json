@@ -1,0 +1,44 @@
+{
+  "elapsed_seconds": 21.421,
+  "linkage": "average",
+  "alpha_title": 0.0,
+  "split_min_size": 41,
+  "max_split_size": 40,
+  "tau_split": 0.83,
+  "tau_edge": 0.9,
+  "tau_mean": 0.84,
+  "tau_min": 0.76,
+  "max_rescue_size": 25,
+  "exact_title_joint_min": 0.84,
+  "stage1_stats": {
+    "split_clusters_input": 747,
+    "subclusters_created": 17089
+  },
+  "stage1_summary": {
+    "total_clusters": 322477,
+    "multi_question_clusters": 110132,
+    "largest_cluster": 40,
+    "clusters_ge_100": 0,
+    "clusters_21_99": 1990,
+    "within_cluster_pairs": 1634738
+  },
+  "rescue_stats": {
+    "total_edges_input": 732484,
+    "eligible_edges": 86610,
+    "accepted_merges": 11120,
+    "accepted_exact_title_merges": 189,
+    "rejected_same_cluster": 3844,
+    "rejected_max_size": 24928,
+    "rejected_complete_link": 46718,
+    "extra_pairs_evaluated": 1048350
+  },
+  "final_summary": {
+    "total_clusters": 311357,
+    "multi_question_clusters": 105834,
+    "largest_cluster": 40,
+    "clusters_ge_100": 0,
+    "clusters_21_99": 2356,
+    "within_cluster_pairs": 1790490
+  },
+  "questions": 625526
+}
